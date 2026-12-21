@@ -18,6 +18,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Install apt-utils
+        run: sudo apt-get update && sudo apt-get install -y apt-utils
+
       - name: Import GPG key
         run: |
           echo "${{ secrets.GPG_PRIVATE_KEY }}" | gpg --batch --import
@@ -27,24 +30,20 @@ jobs:
           mkdir -p public/dists/stable/main/binary-amd64
           mkdir -p public/pool/main
 
-          # Copy .deb files if any exist yet
           if ls pool/main/*.deb 1> /dev/null 2>&1; then
             cp pool/main/*.deb public/pool/main/
           fi
 
-          # Export public key for your OS
           gpg --armor --export > public/public.key
 
-          # Generate Packages index
           cd public
           dpkg-scanpackages --multiversion pool/main > dists/stable/main/binary-amd64/Packages
           gzip -k -f dists/stable/main/binary-amd64/Packages
 
-          # Generate and sign Release file
           cd dists/stable
           apt-ftparchive \
-            -o APT::FTPArchive::Release::Origin="MyCustomOS" \
-            -o APT::FTPArchive::Release::Label="MyCustomOS" \
+            -o APT::FTPArchive::Release::Origin="KarOS" \
+            -o APT::FTPArchive::Release::Label="KarOS" \
             -o APT::FTPArchive::Release::Suite="stable" \
             -o APT::FTPArchive::Release::Codename="stable" \
             -o APT::FTPArchive::Release::Architectures="amd64" \
