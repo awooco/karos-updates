@@ -1,0 +1,61 @@
+name: Build APT Repo
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'pool/**'
+      - '.github/workflows/build-repo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Import GPG key
+        run: |
+          echo "${{ secrets.GPG_PRIVATE_KEY }}" | gpg --batch --import
+
+      - name: Generate APT repository structure
+        run: |
+          mkdir -p public/dists/stable/main/binary-amd64
+          mkdir -p public/pool/main
+
+          # Copy .deb files if any exist yet
+          if ls pool/main/*.deb 1> /dev/null 2>&1; then
+            cp pool/main/*.deb public/pool/main/
+          fi
+
+          # Export public key for your OS
+          gpg --armor --export > public/public.key
+
+          # Generate Packages index
+          cd public
+          dpkg-scanpackages --multiversion pool/main > dists/stable/main/binary-amd64/Packages
+          gzip -k -f dists/stable/main/binary-amd64/Packages
+
+          # Generate and sign Release file
+          cd dists/stable
+          apt-ftparchive \
+            -o APT::FTPArchive::Release::Origin="MyCustomOS" \
+            -o APT::FTPArchive::Release::Label="MyCustomOS" \
+            -o APT::FTPArchive::Release::Suite="stable" \
+            -o APT::FTPArchive::Release::Codename="stable" \
+            -o APT::FTPArchive::Release::Architectures="amd64" \
+            -o APT::FTPArchive::Release::Components="main" \
+            release . > Release
+
+          gpg --batch --yes --armor --detach-sign -o Release.gpg Release
+          gpg --batch --yes --clearsign -o InRelease Release
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
