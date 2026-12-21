@@ -1,0 +1,13 @@
+Package: app-template2
+Version: 1.0.0
+Architecture: amd64
+Maintainer: Builder <builder@example.com>
+Filename: pool/main/app-template2-linux-x86_64.deb
+Size: 12079688
+MD5sum: fc73a914cc2e953e1e689b280f9aa092
+SHA1: c2e39b58526a22aba9e417ef9b9c8d791393652a
+SHA256: 1b3ce9bff33c8a02caabffbeb3f0039887314d8f759945b210de09c9f71ea25d
+Section: base
+Priority: optional
+Description: A Python Tkinter application built with PyInstaller.
+

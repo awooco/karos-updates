@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Mon, 21 Dec 2026 16:14:02 +0000
+Label: KarOS
+Origin: KarOS
+Suite: stable
+MD5Sum:
+ 086ab7527aa1dbcb87fe7ef8435fd72c              134 Release
+ 2895159361533d08606c0c473c47e7f9              427 main/binary-amd64/Packages
+ 43fd021a70c31c39e3fbed0b9a1a56e6              340 main/binary-amd64/Packages.gz
+SHA1:
+ 861b1a2bbb53632e41627948be9dbe1d1b1d26d8              134 Release
+ 4cdb0ea2ab4d4791dfaae45bf06bd3ab4bf17882              427 main/binary-amd64/Packages
+ 31f2d229881f2d0225b0df53d1b6a31caa1364b1              340 main/binary-amd64/Packages.gz
+SHA256:
+ 96d4b14a63f6f0a8007d8eaffb025b74a354ae114218642e1d98522cd84fedfb              134 Release
+ 6d2bce209a951c2708721e4e36b7782bcb5cc8cd8a929a65babf8bda55d9ddaa              427 main/binary-amd64/Packages
+ 578cc5da64b7765265871692b04c39ba5e6edbbeaa71237b03bb9c2cf86a54dd              340 main/binary-amd64/Packages.gz
+SHA512:
+ 9a6d32d2971607d764eb6684aa3e36e3a46126007ebaf523dd6a5c7ed20538676e7de083341466f570d1223ad2085fd2d2896d4b04c018fd98c4a93dc4070e22              134 Release
+ f4c6de5c75d1c591b8aa99278ddc2175ea2296ec86d21618dd53db26b57dbf08626b9a79a5fe3f353c314ccf19eb84a80d381966cbd17092361e7a85a82608d4              427 main/binary-amd64/Packages
+ a75a98b33c3014c97ea5748adacf2d721ce79e86a5677c32879163d79387921e2be1858fbfdcdb693658e8a2948ccbaeda6eff794eaf7e92b2281b938d9ae03b              340 main/binary-amd64/Packages.gz
