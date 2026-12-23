@@ -1,0 +1,25 @@
+[config]
+# Disable built-in wallpaper setting because labwc/autostart runs swaybg directly
+[config.wallpaper]
+set = false
+
+# 1. Waybar colors (import this in ~/.config/waybar/style.css via: @import "colors.css";)
+[templates.waybar]
+input_path = '~/.config/matugen/templates/waybar.css'
+output_path = '~/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'
+
+# 2. labwc window borders and titlebars
+[templates.labwc]
+input_path = '~/.config/matugen/templates/labwc-themerc'
+output_path = '~/.config/labwc/themerc-override'
+post_hook = 'labwc --reconfigure'
+
+# 3. GTK 3 & GTK 4 apps (works best with the adw-gtk3 package installed)
+[templates.gtk3]
+input_path = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-3.0/gtk.css'
+
+[templates.gtk4]
+input_path = '~/.config/matugen/templates/gtk.css'
+output_path = '~/.config/gtk-4.0/gtk.css'

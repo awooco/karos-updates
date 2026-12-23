@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Install Debian to harddrive!
+Exec=sh -c 'pkexec env WAYLAND_DISPLAY="$WAYLAND_DISPLAY" XDG_RUNTIME_DIR="$XDG_RUNTIME_DIR" QT_QPA_PLATFORM=wayland /usr/bin/calamares'
+Icon=install-debian
+Terminal=false
+Categories=System;
