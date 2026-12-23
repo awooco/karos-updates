@@ -23,7 +23,9 @@ dpkg-deb --build --root-owner-group src2/karos pool/main/karos-system_1.1_all.de
 ```
 
 ## packages.gz file build
+```
 dpkg-scanpackages --multiversion . > Packages
 gzip -k -f Packages
 apt-ftparchive release . > Release
 gpg --default-key "replace-this-with-private-key --clearsign -o InRelease Release
+```
