@@ -11,3 +11,16 @@ Section: base
 Priority: optional
 Description: A Python Tkinter application built with PyInstaller.
 
+Package: karos-config
+Version: 1.0.0
+Architecture: all
+Maintainer: KarOS Team <admin@karos.local>
+Filename: pool/main/karos-config_1.0.0_all.deb
+Size: 34190412
+MD5sum: 4d6ac4b25d4c0d94a88fc6031897975d
+SHA1: df63d0a4e2efad6aa9748bf280270adfced61d1c
+SHA256: fd92cae4ab1d1725493103de92fd2bdc7ae6df3000d0b0fecac86bfe65f7e98d
+Section: misc
+Priority: optional
+Description: Custom system configurations, polkit rules, and assets for KarOS
+
