@@ -67,3 +67,4 @@ calamares
 calamares-settings-debian
 dosfstools
 libc6
+zram-tools

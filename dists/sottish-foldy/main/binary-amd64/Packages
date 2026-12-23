@@ -9,7 +9,7 @@ Suggests: adwaita-icon-theme-legacy
 Breaks: adwaita-icon-theme-full (<< 45.1), gnome-themes-standard-data (<< 3.18.0-2~), libmutter-12-0 (<< 44.8-3~), libmutter-13-0 (<< 45.3-3~)
 Replaces: adwaita-icon-theme-full (<< 45.1), gnome-themes-standard-data (<< 3.18.0-2~)
 Provides: adwaita-icon-theme-full (= 48.1-1), gnome-icon-theme-symbolic
-Filename: pool/main/adwaita-icon-theme_48.1-1_all.deb
+Filename: ./adwaita-icon-theme_48.1-1_all.deb
 Size: 504356
 MD5sum: 99fcb1231415cfdf96d17856bfa600a9
 SHA1: f3a9b0daa8970f36c1ef7deac03536614d808360
@@ -35,7 +35,7 @@ Depends: libc6 (>= 2.39), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.8), lib
 Provides: x-terminal-emulator
 Built-Using: rust-ahash (= 0.8.11-9), rust-sctk-adwaita (= 0.10.1-1), rust-wayland-protocols-plasma (= 0.3.6-1), rustc (= 1.85.0+dfsg3-1)
 Static-Built-Using: rust-adler (= 1.0.2-2), rust-ahash (= 0.8.11-9), rust-aho-corasick (= 1.1.3-1), rust-alacritty-config (= 0.2.2-2), rust-alacritty-terminal (= 0.25.0-2), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-arrayref (= 0.3.9-1), rust-arrayvec (= 0.7.6-1), rust-as-raw-xcb-connection (= 1.0.1-1), rust-base64 (= 0.22.1-1), rust-bitflags (= 2.8.0-1), rust-bitflags-1 (= 1.3.2-7), rust-bytemuck (= 1.21.0-1), rust-calloop (= 0.13.0-1), rust-calloop-wayland-source (= 0.3.0-2), rust-cfg-if (= 1.0.0-1), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-lex (= 0.7.4-1), rust-colorchoice (= 1.0.0-1), rust-copypasta (= 0.10.1-3), rust-crc32fast (= 1.4.2-1), rust-crossbeam-channel (= 0.5.15-1), rust-crossbeam-utils (= 0.8.19-1), rust-crossfont (= 0.8.0-2), rust-cursor-icon (= 1.1.0-2), rust-dlib (= 0.5.2-2), rust-downcast-rs (= 1.2.0-1), rust-dpi (= 0.1.1-2), rust-equivalent (= 1.0.1-1), rust-fastrand (= 2.1.1-1), rust-filetime (= 0.2.24-1), rust-flate2 (= 1.1.0-1), rust-foreign-types (= 0.5.0-1), rust-foreign-types-shared (= 0.3.0-1), rust-freetype-rs (= 0.36.0-2), rust-freetype-sys (= 0.20.1-1), rust-getrandom (= 0.2.15-1), rust-glutin (= 0.32.2-2), rust-glutin-egl-sys (= 0.7.1-1), rust-glutin-glx-sys (= 0.6.1-1), rust-hashbrown (= 0.14.5-5), rust-home (= 0.5.9-1), rust-indexmap (= 2.7.0-1), rust-inotify (= 0.9.6-1), rust-inotify-sys (= 0.1.5-1), rust-itoa (= 1.0.14-1), rust-libc (= 0.2.169-1), rust-libloading (= 0.8.5-1), rust-linux-raw-sys (= 0.4.14-1), rust-lock-api (= 0.4.12-1), rust-log (= 0.4.26-1), rust-memchr (= 2.7.4-1), rust-memmap2 (= 0.9.5-1), rust-minimal-lexical (= 0.2.1-2), rust-miniz-oxide (= 0.7.1-2), rust-mio (= 1.0.2-3), rust-nom (= 7.1.3-1), rust-notify (= 6.1.1-3), rust-once-cell (= 1.20.2-1), rust-parking-lot (= 0.12.3-1), rust-parking-lot-core (= 0.9.10-1), rust-percent-encoding (= 2.3.1-1), rust-pin-project-lite (= 0.2.13-1), rust-png (= 0.17.7-4), rust-polling (= 3.4.0-1), rust-raw-window-handle (= 0.6.2-1), rust-regex-automata (= 0.4.9-2), rust-regex-syntax (= 0.8.5-1), rust-rustix (= 0.38.37-1), rust-rustix-openpty (= 0.1.1-1), rust-ryu (= 1.0.19-1), rust-same-file (= 1.0.6-1), rust-scoped-tls (= 1.0.1-1), rust-scopeguard (= 1.2.0-1), rust-sctk-adwaita (= 0.10.1-1), rust-serde (= 1.0.217-1), rust-serde-json (= 1.0.139-1), rust-serde-spanned (= 0.6.7-1), rust-serde-yaml (= 0.9.34-1), rust-signal-hook (= 0.3.17-1), rust-signal-hook-registry (= 1.4.0-1), rust-slab (= 0.4.9-1), rust-smallvec (= 1.13.2-1), rust-smithay-client-toolkit (= 0.19.2-1), rust-smithay-clipboard (= 0.7.2-2), rust-smol-str (= 0.2.0-1), rust-strict-num (= 0.1.1-1), rust-strsim-0.10 (= 0.10.0-4), rust-tempfile (= 3.15.0-1), rust-thiserror-1 (= 1.0.69-1), rust-tiny-skia (= 0.11.4-1), rust-tiny-skia-path (= 0.11.4-1), rust-toml (= 0.8.19-1), rust-toml-datetime (= 0.6.8-1), rust-toml-edit (= 0.22.22-1), rust-tracing (= 0.1.40-1), rust-tracing-core (= 0.1.32-1), rust-unicode-width-0.1 (= 0.1.14-2), rust-unsafe-libyaml (= 0.2.11-1), rust-utf8parse (= 0.2.1-1), rust-vte (= 0.15.0-1), rust-walkdir (= 2.5.0-1), rust-wayland-backend (= 0.3.8-3), rust-wayland-client (= 0.31.8-1), rust-wayland-csd-frame (= 0.3.0-2), rust-wayland-cursor (= 0.31.3-1), rust-wayland-protocols (= 0.32.6-1), rust-wayland-protocols-plasma (= 0.3.6-1), rust-wayland-protocols-wlr (= 0.3.6-1), rust-wayland-sys (= 0.31.6-2), rust-winit (= 0.30.9-2), rust-winnow (= 0.6.26-1), rust-x11-clipboard (= 0.9.2-2), rust-x11-dl (= 2.21.0-1), rust-x11rb (= 0.13.0-2), rust-x11rb-protocol (= 0.13.1-2), rust-xcursor (= 0.3.4-1), rust-xdg (= 2.5.2-3), rust-xkbcommon-dl (= 0.4.2-2), rust-xkeysym (= 0.2.1-1), rust-yeslogic-fontconfig-sys (= 5.0.0-1), rust-zerocopy (= 0.7.34-1), rustc (= 1.85.0+dfsg3-1)
-Filename: pool/main/alacritty_0.15.1-3_amd64.deb
+Filename: ./alacritty_0.15.1-3_amd64.deb
 Size: 2434848
 MD5sum: 6325d8dfd427e67ef29b3ef1eb28800e
 SHA1: b93ccaad3d8164bd11d9ed6e833869a5251bec9c
@@ -50,19 +50,6 @@ Description: Fast, cross-platform, OpenGL terminal emulator
  rather than reimplementing their functionality, it manages to provide a
  flexible set of features with high performance.
 
-Package: app-template2
-Version: 1.0.0
-Architecture: amd64
-Maintainer: Builder <builder@example.com>
-Filename: pool/main/app-template2-linux-x86_64.deb
-Size: 12079688
-MD5sum: fc73a914cc2e953e1e689b280f9aa092
-SHA1: c2e39b58526a22aba9e417ef9b9c8d791393652a
-SHA256: 1b3ce9bff33c8a02caabffbeb3f0039887314d8f759945b210de09c9f71ea25d
-Section: base
-Priority: optional
-Description: A Python Tkinter application built with PyInstaller.
-
 Package: broadcom-sta-dkms
 Source: broadcom-sta
 Version: 6.30.223.271-26
@@ -73,7 +60,7 @@ Depends: dkms (>= 2.1.0.0)
 Recommends: wireless-tools
 Conflicts: broadcom-sta-modules
 Provides: broadcom-sta-modules
-Filename: pool/main/broadcom-sta-dkms_6.30.223.271-26_amd64.deb
+Filename: ./broadcom-sta-dkms_6.30.223.271-26_amd64.deb
 Size: 1552752
 MD5sum: 959171d18cc64ce48cbb11e7d1a47aab
 SHA1: bd49829391eed2b22623a2e7522691333552c391
@@ -104,7 +91,7 @@ Depends: os-prober, libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 3.0),
 Recommends: btrfs-progs, squashfs-tools
 Breaks: calamares-extensions (<< 3.3.12-1)
 Replaces: calamares-extensions (<< 3.3.12-1)
-Filename: pool/main/calamares_3.3.14-1kernora3_amd64.deb
+Filename: ./calamares_3.3.14-1kernora3_amd64.deb
 Size: 4252764
 MD5sum: 95e20bde27578293386b9e6e2a1d783a
 SHA1: 868a3767ba059c7147faf68f49f1a4cea174be6a
@@ -131,7 +118,7 @@ Maintainer: Jonathan Carter <jcc@debian.org>
 Installed-Size: 225
 Depends: calamares, rsync, cryptsetup, libglib2.0-bin, keyutils, pkexec, qml-module-qtquick-window2, qml-module-qtquick2, dconf-gsettings-backend | gsettings-backend
 Provides: calamares-settings
-Filename: pool/main/calamares-settings-debian_13.0.13-1_all.deb
+Filename: ./calamares-settings-debian_13.0.13-1_all.deb
 Size: 129316
 MD5sum: 4527a1bb1d9510a20e012f6d9fea9f80
 SHA1: aa917d3564ee1e18096cca0c5560ae5afbd7ee01
@@ -157,7 +144,7 @@ Installed-Size: 87
 Depends: dbus-daemon (= 1.16.6-0+deb13u1) | dbus-broker, dbus-session-bus-common (>= 1.16.6-0+deb13u1), libpam-systemd, systemd
 Recommends: systemd-sysv
 Provides: dbus-session-bus, default-dbus-session-bus
-Filename: pool/main/dbus-user-session_1.16.6-0+deb13u1_amd64.deb
+Filename: ./dbus-user-session_1.16.6-0+deb13u1_amd64.deb
 Size: 54988
 MD5sum: 496632799e7ba031221d9a49683a0de9
 SHA1: 970c64263e0d101f790b8c02aac42bf403da73d4
@@ -197,7 +184,7 @@ Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.
 Installed-Size: 118
 Depends: dbus-bin (= 1.16.6-0+deb13u1), dbus-daemon (= 1.16.6-0+deb13u1), dbus-session-bus-common (>= 1.16.6-0+deb13u1), libc6 (>= 2.38), libdbus-1-3 (= 1.16.6-0+deb13u1), libx11-6
 Provides: dbus-session-bus
-Filename: pool/main/dbus-x11_1.16.6-0+deb13u1_amd64.deb
+Filename: ./dbus-x11_1.16.6-0+deb13u1_amd64.deb
 Size: 67996
 MD5sum: e136f0a04226f585d471cc863297467d
 SHA1: 955aff21c33278ae425c62b6d1835e8220b50522
@@ -224,7 +211,7 @@ Architecture: amd64
 Maintainer: Andreas Bombe <aeb@debian.org>
 Installed-Size: 310
 Depends: libc6 (>= 2.38)
-Filename: pool/main/dosfstools_4.2-1.2_amd64.deb
+Filename: ./dosfstools_4.2-1.2_amd64.deb
 Size: 133092
 MD5sum: 5ce72aa7528549613fdfe9e27e5fda9b
 SHA1: c15c83dc2fd38334bd1ccbe8a7dba6ecc14232f3
@@ -243,7 +230,7 @@ Maintainer: Debian QA Group <packages@qa.debian.org>
 Installed-Size: 51
 Depends: libc6 (>= 2.38), libffmpegthumbnailer4v5 (>= 2.2.3), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Suggests: libglib2.0-0
-Filename: pool/main/ffmpegthumbnailer_2.2.3-2_amd64.deb
+Filename: ./ffmpegthumbnailer_2.2.3-2_amd64.deb
 Size: 16052
 MD5sum: 01f04acf38d21526852cd0c1ac2a5ff1
 SHA1: a9348b37cab84076a7ec442cda77e4759ba158b4
@@ -266,7 +253,7 @@ Architecture: all
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
 Installed-Size: 97239
 Suggests: initramfs-tools
-Filename: pool/main/firmware-atheros_20250410-2_all.deb
+Filename: ./firmware-atheros_20250410-2_all.deb
 Size: 29474828
 MD5sum: bc0319823eb37c4c8fad6c9fcd374ada
 SHA1: dabc3d20b73e4144a8ae9482fe16ac9298c944ca
@@ -287,7 +274,7 @@ Architecture: all
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
 Installed-Size: 114123
 Suggests: initramfs-tools
-Filename: pool/main/firmware-iwlwifi_20250410-2_all.deb
+Filename: ./firmware-iwlwifi_20250410-2_all.deb
 Size: 16693476
 MD5sum: 8cf1f40010a8161e66218fc9f211fb61
 SHA1: 0c58b8895a623742f6c4cfb3d9d306d1578a25c1
@@ -308,7 +295,7 @@ Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
 Installed-Size: 365
 Depends: firmware-linux-free, firmware-linux-nonfree (= 20250410-2)
 Recommends: intel-microcode, amd64-microcode
-Filename: pool/main/firmware-linux_20250410-2_all.deb
+Filename: ./firmware-linux_20250410-2_all.deb
 Size: 71772
 MD5sum: 44abecad05f39bf9c6c8aa9e8d68f912
 SHA1: 745a789a181ddce59ea21164aa36cfb6f3d80621
@@ -327,7 +314,7 @@ Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
 Installed-Size: 365
 Depends: firmware-misc-nonfree (= 20250410-2), firmware-amd-graphics (= 20250410-2)
 Recommends: intel-microcode, amd64-microcode
-Filename: pool/main/firmware-linux-nonfree_20250410-2_all.deb
+Filename: ./firmware-linux-nonfree_20250410-2_all.deb
 Size: 71776
 MD5sum: 68e6c5ce6dc0379b536484e645e22722
 SHA1: c9b576e26e386ca4d9dde613ffcb88c313a0cc18
@@ -347,7 +334,7 @@ Installed-Size: 19187
 Suggests: initramfs-tools
 Conflicts: firmware-realtek-rtl8723cs-bt
 Replaces: firmware-realtek-rtl8723cs-bt
-Filename: pool/main/firmware-realtek_20250410-2_all.deb
+Filename: ./firmware-realtek_20250410-2_all.deb
 Size: 2859648
 MD5sum: 2a460b7e06d7c4f9c68b507e1d8c9423
 SHA1: 8605cc6498a75b461c73cff9a8f989f18e957d5c
@@ -370,7 +357,7 @@ Recommends: ca-certificates, default-dbus-system-bus | dbus-system-bus, desktop-
 Suggests: avahi-daemon, malcontent-gui
 Conflicts: xdg-app
 Replaces: xdg-app
-Filename: pool/main/flatpak_1.16.6-1~deb13u4_amd64.deb
+Filename: ./flatpak_1.16.6-1~deb13u4_amd64.deb
 Size: 1554588
 MD5sum: 028f85b81105066becb1b9b7a9264ed4
 SHA1: 92f700ff42c652d5ea20b77890a44fd3badb5485
@@ -403,7 +390,7 @@ Maintainer: Debian Fonts Task Force <debian-fonts@lists.debian.org>
 Installed-Size: 1369
 Enhances: libjs-twitter-bootstrap, node-less, sass
 Provides: node-font-awesome (= 4.7.0~5.0.10+really4.7.0~dfsg-4.1), sass-stylesheets-fonts-awesome
-Filename: pool/main/fonts-font-awesome_5.0.10+really4.7.0~dfsg-4.1_all.deb
+Filename: ./fonts-font-awesome_5.0.10+really4.7.0~dfsg-4.1_all.deb
 Size: 517040
 MD5sum: df46d41772b221b5290249a8660c7fd4
 SHA1: 1b9bddc539da7c0d8226773a3077b924320b05c0
@@ -437,7 +424,7 @@ Conflicts: fwupdate-amd64-signed, fwupdate-arm64-signed, fwupdate-armhf-signed, 
 Breaks: fwupdate (<< 12-7), libdfu-dev (<< 0.9.7-1), libdfu1 (<< 0.9.7-1)
 Replaces: fwupdate (<< 12-7), gir1.2-dfu-1.0 (<< 0.9.7-1), libdfu-dev (<< 0.9.7-1), libdfu1 (<< 0.9.7-1)
 Provides: fwupdate
-Filename: pool/main/fwupd_2.0.20-1~deb13u1_amd64.deb
+Filename: ./fwupd_2.0.20-1~deb13u1_amd64.deb
 Size: 4726172
 MD5sum: f024a4fc5757a86f813d7b8f513cea38
 SHA1: de95d015cba6dd89a03d9f3fe43a2aaec9d76213
@@ -460,7 +447,7 @@ Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.
 Installed-Size: 397
 Depends: gvfs-common (= 1.57.2-2+deb13u1), gvfs-daemons (<< 1.57.2-2+deb13u1.1~), gvfs-daemons (>= 1.57.2-2+deb13u1), gvfs-libs (= 1.57.2-2+deb13u1), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.83.0)
 Suggests: gvfs-backends
-Filename: pool/main/gvfs_1.57.2-2+deb13u1_amd64.deb
+Filename: ./gvfs_1.57.2-2+deb13u1_amd64.deb
 Size: 127924
 MD5sum: ed1f8735a168b2cf68579db9fbbab133
 SHA1: 941f45294ba6a21b745a49a7df4dbc9bbb35df2d
@@ -488,7 +475,7 @@ Installed-Size: 1948
 Depends: gvfs (= 1.57.2-2+deb13u1), gvfs-common (= 1.57.2-2+deb13u1), gvfs-daemons (= 1.57.2-2+deb13u1), gvfs-libs (= 1.57.2-2+deb13u1), psmisc, dconf-gsettings-backend | gsettings-backend, libarchive13t64 (>= 3.0.4), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavahi-glib1 (>= 0.6.16), libc6 (>= 2.38), libcdio-cdda2t64 (>= 10.2+2.0.0), libcdio-paranoia2t64 (>= 10.2+2.0.0), libcdio19t64 (>= 2.1.0), libgcrypt20 (>= 1.11.0), libgdata22 (>= 0.18.0), libglib2.0-0t64 (>= 2.83.0), libgoa-1.0-0b (>= 3.53.1), libgphoto2-6t64 (>= 2.5.10), libgphoto2-port12t64 (>= 2.5.10), libgudev-1.0-0 (>= 147), libimobiledevice-1.0-6 (>= 1.3.0), libmsgraph-1-1 (>= 0.3.0), libmtp9t64 (>= 1.1.21), libnfs14 (>= 1.9.8), libplist-2.0-4 (>= 2.3.0), libpolkit-gobject-1-0 (>= 0.101), libsmbclient0 (>= 2:4.12.0+dfsg), libsoup-3.0-0 (>= 3.0.3), libusb-1.0-0 (>= 2:1.0.21), libxml2 (>= 2.7.4)
 Recommends: gnome-keyring | kwalletmanager, wsdd
 Suggests: bluez-obexd, pkexec, samba-common
-Filename: pool/main/gvfs-backends_1.57.2-2+deb13u1_amd64.deb
+Filename: ./gvfs-backends_1.57.2-2+deb13u1_amd64.deb
 Size: 370112
 MD5sum: a84d1cf10417d198d98781a256beb17b
 SHA1: 14300504589ac942b8fcabebec5be27a51dd84d2
@@ -514,7 +501,7 @@ Architecture: amd64
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 63
 Depends: fuse3, gvfs (= 1.57.2-2+deb13u1), libc6 (>= 2.34), libfuse3-4 (>= 3.17.2), libglib2.0-0t64 (>= 2.83.0)
-Filename: pool/main/gvfs-fuse_1.57.2-2+deb13u1_amd64.deb
+Filename: ./gvfs-fuse_1.57.2-2+deb13u1_amd64.deb
 Size: 22956
 MD5sum: ad2434a8a5d7e8cf9e8cf9c09398b754
 SHA1: a2dfe96f04243a2d88e32fe6c0458140e9f1af32
@@ -535,15 +522,28 @@ Description: userspace virtual filesystem - fuse server
 Package: karos-config
 Version: 1.0.0
 Architecture: all
-Maintainer: KarOS Team <admin@karos.local>
-Filename: pool/main/karos-config_1.0.0_all.deb
-Size: 34190412
-MD5sum: 4d6ac4b25d4c0d94a88fc6031897975d
-SHA1: df63d0a4e2efad6aa9748bf280270adfced61d1c
-SHA256: fd92cae4ab1d1725493103de92fd2bdc7ae6df3000d0b0fecac86bfe65f7e98d
+Maintainer: KarOS Team <jameskuyt655@gmail.com>
+Filename: ./karos-config_1.1_all.deb
+Size: 34188200
+MD5sum: 24318b739c4f69db752b2f594bd45447
+SHA1: 0defcd1754605d10eab4c5a55c2bfe8ac778dde6
+SHA256: e04c6d32a002adbdc2808b6562644bb439f73ebc71318e02ad8323f53c9ef2ee
 Section: misc
 Priority: optional
 Description: Custom system configurations, polkit rules, and assets for KarOS
+
+Package: karos-system
+Version: 1.1
+Architecture: all
+Maintainer: KarOS Team <jameskuyt655@gmail.com>
+Filename: ./karos-system_1.1_all.deb
+Size: 4260
+MD5sum: efe11bdae6c4a3bec600182b43dc253f
+SHA1: ea35ef098ed7d96d2f5244aef528b1d4655f9d50
+SHA256: 5f16adb5b913b6d6be02d5f6cc4769a3372dcf54af9680f663c1cc0cbe473aa5
+Section: misc
+Priority: optional
+Description: the system for karos
 
 Package: kf6-breeze-icon-theme
 Source: kf6-breeze-icons
@@ -554,7 +554,7 @@ Installed-Size: 59719
 Depends: hicolor-icon-theme
 Breaks: breeze-icon-theme (<< 4:5.115.0-3~)
 Replaces: breeze-icon-theme (<< 4:5.115.0-3~)
-Filename: pool/main/kf6-breeze-icon-theme_6.13.0-3_all.deb
+Filename: ./kf6-breeze-icon-theme_6.13.0-3_all.deb
 Size: 3895352
 MD5sum: 75075e1cb730bb86d543df759e3a89c8
 SHA1: 02ba0d22732cb9fc9392326f6424aec16ce9c5e3
@@ -575,7 +575,7 @@ Maintainer: Lab Wayland Compositor Team <team+labwc@tracker.debian.org>
 Installed-Size: 713
 Depends: xwayland, libc6 (>= 2.38), libcairo2 (>= 1.14.0), libglib2.0-0t64 (>= 2.12.0), libinput10 (>= 1.5.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.22.0), libpixman-1-0 (>= 0.25.2), libpng16-16t64 (>= 1.6.46), librsvg2-2 (>= 2.46.0), libsfdo0 (>= 0.1.3), libwayland-server0 (>= 1.20.92), libwlroots-0.18 (>= 0.18.0), libxcb1, libxkbcommon0 (>= 1.0.0), libxml2 (>= 2.7.4)
 Suggests: foot | alacritty | x-terminal-emulator, kanshi, mako-notifier, swaybg, swayidle, waybar
-Filename: pool/main/labwc_0.8.3-1_amd64.deb
+Filename: ./labwc_0.8.3-1_amd64.deb
 Size: 263856
 MD5sum: 4fde919ee5e02a586f990bfe017f086c
 SHA1: 7a5a6fb6939d03103f913006628380a8c9fcdece
@@ -600,7 +600,7 @@ Architecture: amd64
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 38
 Depends: libc6 (>= 2.2.5), liblayershellqtinterface6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6waylandclient6 (>= 6.7.0~), libstdc++6 (>= 5), qt6-waylandclient-private-abi (= 6.8.2)
-Filename: pool/main/layer-shell-qt_6.3.4-1_amd64.deb
+Filename: ./layer-shell-qt_6.3.4-1_amd64.deb
 Size: 8244
 MD5sum: cbfc3fe9f5805f3df8af39b34793d8fa
 SHA1: 79b5004fb8b704a43163510d8dbe75d98abc0cfb
@@ -625,7 +625,7 @@ Recommends: libidn2-0 (>= 2.0.5~)
 Suggests: glibc-doc, debconf | debconf-2.0, libc-l10n, locales, libnss-nis, libnss-nisplus
 Breaks: base-files (<< 13.3~), chrony (<< 4.2-3~), dhcpcd (<< 1:10.1.0-7~), fakechroot (<< 2.19-3.5), firefox (<< 91~), firefox-esr (<< 91~), gnumach-image-1.8-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-486-dbg (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486 (<< 2:1.8+git20210923~), gnumach-image-1.8-xen-486-dbg (<< 2:1.8+git20210923~), hurd (<< 1:0.9.git20220301-2), libamdhip64-5 (<< 5.7.1-5+b1), libhiprtc-builtins5 (<< 5.7.1-5+b1), librccl1 (<< 5.4.3-3+b1), libswupdate0.1 (<< 2024.12.1+dfsg-1+b3), locales (<< 2.41), locales-all (<< 2.41), lua-swupdate (<< 2024.12.1+dfsg-1+b3), nscd (<< 2.41), pd-scaf (<< 1:0.14.1+darcs20180201-6+b4), postgresql-15-pllua (<< 1:2.0.12-4), postgresql-17-pllua (<< 1:2.0.12-3+b2), python3-iptables (<< 1.0.0-2), python3-mrgingham (<< 1.25-1), python3-onnxruntime (<< 1.20.1+dfsg-2~), sysvinit (<< 3.09-2~), sysvinit-core (<< 3.09-2~), tinydns (<< 1:1.05-14), uwsgi-plugin-pypy3 (<< 0.0.2+b1), valgrind (<< 1:3.19.0-1~)
 Replaces: libc6-amd64
-Filename: pool/main/libc6_2.41-12+deb13u6_amd64.deb
+Filename: ./libc6_2.41-12+deb13u6_amd64.deb
 Size: 2852508
 MD5sum: 136fd3bd874f3d04075737e54412022c
 SHA1: 3bcd5b6e7a6002bfd91c797b3e0403dbe9e13696
@@ -646,7 +646,7 @@ Architecture: amd64
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 366
 Depends: libglib2.0-data, libc6 (>= 2.38), libelf1t64 (>= 0.142), libglib2.0-0t64 (= 2.84.4-3~deb13u5)
-Filename: pool/main/libglib2.0-bin_2.84.4-3~deb13u5_amd64.deb
+Filename: ./libglib2.0-bin_2.84.4-3~deb13u5_amd64.deb
 Size: 132488
 MD5sum: 87f7f97f1a024f8b59d8faf5f6ee6126
 SHA1: 1ea295ffdd277033a69fe5913a8fafa1a98fc909
@@ -682,7 +682,7 @@ Recommends: dbus-user-session
 Suggests: libcryptsetup12, libidn2-0, libp11-kit0, libtss2-rc0t64
 Conflicts: libpam-elogind-compat
 Provides: default-logind (= 257.13-1~deb13u1), logind (= 257.13-1~deb13u1)
-Filename: pool/main/libpam-systemd_257.13-1~deb13u1_amd64.deb
+Filename: ./libpam-systemd_257.13-1~deb13u1_amd64.deb
 Size: 297256
 MD5sum: a35c85d15d1816ae4af605d12568a205
 SHA1: 055367b3982807bcfdb6557281051239fc63b633
@@ -708,7 +708,7 @@ Installed-Size: 97521
 Depends: libjavascriptcoregtk-4.1-0 (= 2.54.5-1~deb13u1), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, libgles2, bubblewrap (>= 0.3.1), xdg-dbus-proxy, libatk1.0-0t64 (>= 1.32.0), libatomic1 (>= 4.8), libavif16 (>= 1.2.1), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdrm2 (>= 2.4.112), libenchant-2-2 (>= 2.2.3), libepoxy0 (>= 1.3), libexpat1 (>= 2.1~beta3), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.0), libgcrypt20 (>= 1.11.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgpg-error0 (>= 1.14), libgstreamer-gl1.0-0 (>= 1.14.0), libgstreamer-plugins-base1.0-0 (>= 1.23.1), libgstreamer1.0-0 (>= 1.25.1), libgtk-3-0t64 (>= 3.23.0), libharfbuzz-icu0 (>= 0.9.9), libharfbuzz0b (>= 1.8.6), libhyphen0 (>= 2.7.1), libicu76 (>= 76.1-1~), libjpeg62-turbo (>= 1:1.5.0), libjxl0.11 (>= 0.6.1), liblcms2-2 (>= 2.2+git20110628), libmanette-0.2-0 (>= 0.2.9), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libpng16-16t64 (>= 1.6.46), libseccomp2 (>= 0.0.0~20120605), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 3.0.3), libsqlite3-0 (>= 3.8.7), libstdc++6 (>= 12), libsystemd0, libtasn1-6 (>= 4.14), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), libwayland-server0 (>= 1.0.2), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libwebpmux3 (>= 1.5.0), libx11-6, libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25), zlib1g (>= 1:1.2.11.dfsg)
 Recommends: gstreamer1.0-gl, libgl1-mesa-dri, xdg-desktop-portal-gtk, gstreamer1.0-libav, gstreamer1.0-plugins-bad
 Suggests: gstreamer1.0-alsa
-Filename: pool/main/libwebkit2gtk-4.1-0_2.54.5-1~deb13u1_amd64.deb
+Filename: ./libwebkit2gtk-4.1-0_2.54.5-1~deb13u1_amd64.deb
 Size: 24918728
 MD5sum: e70cc4ef02c35ef31bf253ab206c9924
 SHA1: 91659741a39428d2446ef90b5c979908911ac166
@@ -738,7 +738,7 @@ Architecture: amd64
 Maintainer: Jakob Haufe <sur5r@debian.org>
 Installed-Size: 46
 Depends: libc6 (>= 2.38), libxcb-image0 (>= 0.2.1), libxcb-render-util0, libxcb-render0, libxcb1
-Filename: pool/main/libxcb-cursor0_0.1.5-1_amd64.deb
+Filename: ./libxcb-cursor0_0.1.5-1_amd64.deb
 Size: 17128
 MD5sum: 48da7e067100e8eb186fd407928f25ef
 SHA1: c4f40446c5ee59f8c8f1d3117be83b9dc864b602
@@ -765,7 +765,7 @@ Architecture: amd64
 Maintainer: Debian XML/SGML Group <debian-xml-sgml-pkgs@lists.alioth.debian.org>
 Installed-Size: 181
 Depends: libc6 (>= 2.34), liblzma5 (>= 5.1.1alpha+20110809), libxml2 (>= 2.9.0), zlib1g (>= 1:1.1.4)
-Filename: pool/main/libxml2-utils_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb
+Filename: ./libxml2-utils_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb
 Size: 101244
 MD5sum: cde6a785e7e57253d9e40e025992b1ae
 SHA1: 2536948ef8b2136044eae175e8d65dde356580d3
@@ -794,7 +794,7 @@ Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
 Installed-Size: 13
 Depends: linux-headers-6.12.122+deb13-amd64 (= 6.12.122-1)
 Provides: linux-headers-generic
-Filename: pool/main/linux-headers-amd64_6.12.122-1_amd64.deb
+Filename: ./linux-headers-amd64_6.12.122-1_amd64.deb
 Size: 1412
 MD5sum: 5a12730b298fc41cd7bfa44f5a23618c
 SHA1: bb132c072d51b2318112716497dfa6166addb447
@@ -816,7 +816,7 @@ Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.0.0),
 Breaks: lxsession (<< 0.5.3-1)
 Replaces: lxsession (<< 0.5.3-1)
 Provides: polkit-1-auth-agent
-Filename: pool/main/lxpolkit_0.5.6-2_amd64.deb
+Filename: ./lxpolkit_0.5.6-2_amd64.deb
 Size: 12024
 MD5sum: 49e885913cb97c07941c71150d6a21f9
 SHA1: 38d11d7e14a57102c810faa74f9f428a714369cb
@@ -841,7 +841,7 @@ Depends: mesa-utils-bin
 Conflicts: mesa-utils-extra
 Replaces: mesa-utils-extra
 Provides: mesa-utils-extra
-Filename: pool/main/mesa-utils_9.0.0-2+b2_amd64.deb
+Filename: ./mesa-utils_9.0.0-2+b2_amd64.deb
 Size: 953328
 MD5sum: 9893a7e049d6dc62740ef9757a4c11b4
 SHA1: 2021f57850ff1150bea8bb78da68a69be7147029
@@ -861,7 +861,7 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 81104
 Depends: libvulkan1, libc6 (>= 2.39), libdrm-amdgpu1 (>= 2.4.121), libdrm2 (>= 2.4.121), libelf1t64 (>= 0.142), libexpat1 (>= 2.0.1), libgcc-s1 (>= 4.2), libllvm19 (>= 1:19.1.0), libstdc++6 (>= 11), libwayland-client0 (>= 1.23.0), libx11-xcb1, libxcb-dri3-0 (>= 1.17.0), libxcb-present0 (>= 1.17.0), libxcb-randr0 (>= 1.13), libxcb-shm0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.9.2), libxshmfence1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
 Provides: vulkan-icd
-Filename: pool/main/mesa-vulkan-drivers_25.0.7-2+deb13u1_amd64.deb
+Filename: ./mesa-vulkan-drivers_25.0.7-2+deb13u1_amd64.deb
 Size: 14185752
 MD5sum: 2b531811308b7d12b83beb1095c14575
 SHA1: 903512da5d6a94994ea17ac4854f90128b86a695
@@ -885,7 +885,7 @@ Recommends: notification-daemon, gnome-keyring, gnome-icon-theme, mobile-broadba
 Suggests: network-manager-openconnect-gnome, network-manager-openvpn-gnome, network-manager-vpnc-gnome, network-manager-pptp-gnome
 Breaks: network-manager-gnome (<< 1.36.0-3~)
 Replaces: network-manager-gnome (<< 1.36.0-3~)
-Filename: pool/main/network-manager-applet_1.36.0-3+b1_amd64.deb
+Filename: ./network-manager-applet_1.36.0-3+b1_amd64.deb
 Size: 82300
 MD5sum: a7ead3b03284a65444dd5d43426902f6
 SHA1: 40e159b3c2414179d04debdc08dc4f83bda88a41
@@ -913,7 +913,7 @@ Installed-Size: 5316
 Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.44.0), libgtk-3-0t64 (>= 3.21.6), libjansson4 (>= 2.14), libnm0 (>= 1.40.0), libnma0 (>= 1.8.36), libselinux1 (>= 3.1~), network-manager, policykit-1-gnome | polkit-1-auth-agent, default-dbus-session-bus | dbus-session-bus
 Breaks: network-manager-gnome (<< 1.36.0-3~)
 Replaces: network-manager-gnome (<< 1.36.0-3~)
-Filename: pool/main/nm-connection-editor_1.36.0-3+b1_amd64.deb
+Filename: ./nm-connection-editor_1.36.0-3+b1_amd64.deb
 Size: 816288
 MD5sum: 91d7e5afc294c1afbc606a4f255e67f0
 SHA1: 4610903b398995f94b22fe4af19663d9bb7d94d5
@@ -938,7 +938,7 @@ Maintainer: Pulseaudio maintenance team <pkg-pulseaudio-devel@lists.alioth.debia
 Installed-Size: 1207
 Depends: libc6 (>= 2.34), libcanberra0 (>= 0.16), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.32.0), libglibmm-2.68-1t64 (>= 2.76), libgtk-4-1 (>= 4.0.0), libgtkmm-4.0-0 (>= 4.10.0), libjson-glib-1.0-0 (>= 1.5.2), libpulse-mainloop-glib0 (>= 15), libpulse0 (>= 15), libsigc++-3.0-0 (>= 3.2.0), libstdc++6 (>= 12)
 Recommends: pulseaudio | pipewire-pulse
-Filename: pool/main/pavucontrol_6.1-1_amd64.deb
+Filename: ./pavucontrol_6.1-1_amd64.deb
 Size: 199020
 MD5sum: 61a65ca26b3cd9b2db50130e0ffdc616
 SHA1: d8bb3f107dd7abbf29e34c98a6d774b18c0c0b11
@@ -963,7 +963,7 @@ Installed-Size: 30
 Depends: libspa-0.2-bluetooth, pipewire-alsa, pipewire-pulse, wireplumber (>= 0.5.0)
 Conflicts: pulseaudio, pulseaudio-module-bluetooth
 Replaces: pulseaudio, pulseaudio-module-bluetooth
-Filename: pool/main/pipewire-audio_1.4.2-1_all.deb
+Filename: ./pipewire-audio_1.4.2-1_all.deb
 Size: 19496
 MD5sum: 86c393b874228cdd402b0a669c693b7d
 SHA1: 7c84aee942a8b5b978e74266ed3bdc8747fe1058
@@ -995,7 +995,7 @@ Suggests: libspa-0.2-bluetooth, pulseaudio-utils
 Conflicts: pulseaudio-module-gsettings
 Breaks: pipewire-bin (<< 0.3.27-2)
 Replaces: pipewire-bin (<< 0.3.27-2)
-Filename: pool/main/pipewire-pulse_1.4.2-1_amd64.deb
+Filename: ./pipewire-pulse_1.4.2-1_amd64.deb
 Size: 24696
 MD5sum: d14fd5af9d7b8e93118e466ec6bccdbc
 SHA1: 3da85f80c0710556c3f0a6d9937dd3f423e7ed5a
@@ -1024,7 +1024,7 @@ Installed-Size: 61
 Depends: polkitd (= 126-2), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.36.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (= 126-2), libpolkit-gobject-1-0 (= 126-2)
 Breaks: policykit-1 (<< 0.120-4~)
 Replaces: policykit-1 (<< 0.120-4~)
-Filename: pool/main/pkexec_126-2_amd64.deb
+Filename: ./pkexec_126-2_amd64.deb
 Size: 24908
 MD5sum: 3dc6e7025c0bd4edcefff74a7ad546ba
 SHA1: 97fa97cab7a31877a50bc640fd850fd8ac043f6d
@@ -1058,7 +1058,7 @@ Architecture: amd64
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 730
 Depends: flatpak, plasma-discover (= 6.3.6-1), libappstreamqt3 (>= 1.0.5), libc6 (>= 2.14), libflatpak0 (>= 1.15.6), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.56.0), libkf6configcore6 (>= 6.10.0~), libkf6coreaddons6 (>= 6.10.0~), libkf6i18n6 (>= 6.10.0~), libkf6kiogui6 (>= 6.10.0~), libkf6service-bin, libkf6service6 (>= 6.0.0), libqcoro6core0t64 (>= 0.4.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7.0~), libqt6network6 (>= 6.7.0~), libstdc++6 (>= 14)
-Filename: pool/main/plasma-discover-backend-flatpak_6.3.6-1_amd64.deb
+Filename: ./plasma-discover-backend-flatpak_6.3.6-1_amd64.deb
 Size: 220132
 MD5sum: 4aad9839a2402fb6c62e38801eca3b77
 SHA1: c40bca1c0a5bf7516d15ef2b77caf6257a073dd8
@@ -1082,7 +1082,7 @@ Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 140
 Depends: plasma-discover (= 6.3.6-1), libc6 (>= 2.14), libfwupd3 (>= 2.0.0), libglib2.0-0t64 (>= 2.22.0), libkf6i18n6 (>= 6.10.0~), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.7.0~), libqt6network6 (>= 6.7.0~), libstdc++6 (>= 5)
 Recommends: fwupd
-Filename: pool/main/plasma-discover-backend-fwupd_6.3.6-1_amd64.deb
+Filename: ./plasma-discover-backend-fwupd_6.3.6-1_amd64.deb
 Size: 41372
 MD5sum: 46cc8337acaeeb7c3b8ea468f1ad86d2
 SHA1: 2dc15e21cdb6db564939e868117d248c6d2a3cbd
@@ -1106,7 +1106,7 @@ Installed-Size: 513
 Depends: adduser | systemd-sysusers, default-dbus-system-bus | dbus-system-bus, default-logind | logind, xml-core (>= 0.14), libc6 (>= 2.38), libduktape207 (>= 2.0.3), libexpat1 (>= 2.0.1), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (= 126-2), libpolkit-gobject-1-0 (= 126-2), libsystemd0 (>= 253)
 Breaks: policykit-1 (<< 0.120-4~), polkitd-javascript (<< 121+compat0.1-3~)
 Replaces: policykit-1 (<< 0.120-4~), polkitd-javascript (<< 121+compat0.1-3~)
-Filename: pool/main/polkitd_126-2_amd64.deb
+Filename: ./polkitd_126-2_amd64.deb
 Size: 122468
 MD5sum: b620d2d84b8d660da5af1630f5dfef42
 SHA1: 5e68b196507d0f39390b5bd398c42be2ebad6e91
@@ -1141,7 +1141,7 @@ Architecture: amd64
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 72
 Depends: qml6-module-qtquick, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.8.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: pool/main/qml6-module-qtquick-window_6.8.2+dfsg-7_amd64.deb
+Filename: ./qml6-module-qtquick-window_6.8.2+dfsg-7_amd64.deb
 Size: 16720
 MD5sum: bffc22f6fae1da48e5f64e1136250eed
 SHA1: ffebf0f974c11168c2b974d93d2a60afcbcffc0f
@@ -1165,7 +1165,7 @@ Installed-Size: 1023
 Depends: libc6 (>= 2.34), libegl1, libopengl0, libqt6core6t64 (>= 6.8.2+dfsg~), libqt6dbus6 (>= 6.8.2+dfsg~), libqt6gui6 (>= 6.8.2+dfsg~), libqt6opengl6 (>= 6.8.2+dfsg~), libqt6svg6 (>= 6.8.2~), libqt6waylandclient6 (>= 6.6.0), libqt6waylandcompositor6 (>= 6.6.0), libqt6wlshellintegration6 (>= 6.6.0), libstdc++6 (>= 12), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), libwayland-server0 (>= 1.8.0), qt6-base-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2), qt6-waylandcompositor-private-abi (= 6.8.2)
 Breaks: libqt6waylandeglclienthwintegration6, libqt6waylandeglcompositorhwintegration6
 Replaces: libqt6waylandeglclienthwintegration6, libqt6waylandeglcompositorhwintegration6
-Filename: pool/main/qt6-wayland_6.8.2-4_amd64.deb
+Filename: ./qt6-wayland_6.8.2-4_amd64.deb
 Size: 178532
 MD5sum: 93aad1cfa40755b1153cdf6bc7a8c0de
 SHA1: 7915a0f2c5afeca205e6d35f86b2d671360c1c19
@@ -1191,7 +1191,7 @@ Architecture: amd64
 Maintainer: Peter Blackman <peter@pblackman.plus.com>
 Installed-Size: 762
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 11), qt6-base-private-abi (= 6.8.2), libqt6svg6
-Filename: pool/main/qt6ct_0.10-2+b1_amd64.deb
+Filename: ./qt6ct_0.10-2+b1_amd64.deb
 Size: 174792
 MD5sum: 8417c55656973b6ab114cabb93f6a2d1
 SHA1: 6f8691a318425de404e3dafc62c2b9441813bf6e
@@ -1210,7 +1210,7 @@ Architecture: amd64
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1488
 Depends: libc6 (>= 2.34), libegl1, libgcc-s1 (>= 3.4), libgl1, libqt5core5t64 (>= 5.15.15+dfsg~), libqt5gui5t64 (>= 5.15.15+dfsg~) | libqt5gui5-gles (>= 5.15.15+dfsg~), libqt5waylandclient5 (>= 5.14.1), libqt5waylandcompositor5 (>= 5.14.1), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), libwayland-server0 (>= 1.8.0), libx11-6, libxcomposite1 (>= 1:0.4.6), qtbase-abi-5-15-15, qtwayland-client-abi-5-15-15, qtwayland-compositor-abi-5-15-15
-Filename: pool/main/qtwayland5_5.15.15-3_amd64.deb
+Filename: ./qtwayland5_5.15.15-3_amd64.deb
 Size: 203124
 MD5sum: 122376bf5faafb3c5b8e84c6285b6b71
 SHA1: 34e2ded2764676deb768306cf154af8fbff7e55e
@@ -1233,7 +1233,7 @@ Architecture: amd64
 Maintainer: Chris Hofstaedtler <zeha@debian.org>
 Installed-Size: 111
 Depends: libc6 (>= 2.38), libsmartcols1 (= 2.41.5-0+deb13u1)
-Filename: pool/main/rfkill_2.41.5-0+deb13u1_amd64.deb
+Filename: ./rfkill_2.41.5-0+deb13u1_amd64.deb
 Size: 43944
 MD5sum: d8b72808c185fe37cf16308fe5ffb899
 SHA1: c56baf1ec9e6c91ee1fb9408f0fa3ce351049977
@@ -1257,7 +1257,7 @@ Recommends: libpam-systemd, sddm-theme-debian-breeze | sddm-theme
 Suggests: libpam-kwallet5
 Breaks: sddm-theme-breeze (<< 4:6.0.0~)
 Provides: x-display-manager
-Filename: pool/main/sddm_0.21.0+git20250502.4fe234b-2_amd64.deb
+Filename: ./sddm_0.21.0+git20250502.4fe234b-2_amd64.deb
 Size: 740588
 MD5sum: 99887acc094e158cda54518d1ebb9833
 SHA1: f7db9c14b70fdf1a831750a45d7bb962201e449e
@@ -1278,7 +1278,7 @@ Installed-Size: 104
 Pre-Depends: debconf, init-system-helpers (>= 1.54~)
 Depends: libc6 (>= 2.34)
 Recommends: libseat1
-Filename: pool/main/seatd_0.9.1-1_amd64.deb
+Filename: ./seatd_0.9.1-1_amd64.deb
 Size: 27312
 MD5sum: 5f70df5577aeb86a43e20b8e253af1df
 SHA1: 5acbbfeeb402bf8611cb0547378b1a75b57c0adb
@@ -1298,7 +1298,7 @@ Installed-Size: 57
 Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.12.0), libwayland-client0 (>= 1.20.0)
 Breaks: sway (<< 1.1~rc1)
 Replaces: sway (<< 1.1~rc1)
-Filename: pool/main/swaybg_1.2.1-1_amd64.deb
+Filename: ./swaybg_1.2.1-1_amd64.deb
 Size: 15208
 MD5sum: 2a842a4af622e24dc0fad4e4c50af570
 SHA1: 98e04ab9dda8f73a48ca0d40c2821398817ca3ec
@@ -1321,7 +1321,7 @@ Recommends: default-dbus-session-bus | dbus-session-bus, gvfs, policykit-1-gnome
 Suggests: thunar-archive-plugin, thunar-media-tags-plugin, gvfs-backends
 Breaks: thunar-data (<< 1.2.3-3)
 Replaces: thunar-data (<< 1.2.3-3)
-Filename: pool/main/thunar_4.20.2-1+deb13u1_amd64.deb
+Filename: ./thunar_4.20.2-1+deb13u1_amd64.deb
 Size: 408800
 MD5sum: 942a3a6cedc358d4c89c7873a5b15e05
 SHA1: 577ddf321db00a8cc32c4a19676e6813d09f901f
@@ -1342,7 +1342,7 @@ Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 408
 Depends: thunar (>= 0.5.0rc2-1), libc6 (>= 2.4), libglib2.0-0t64 (>= 2.32.0), libgtk-3-0t64 (>= 3.16.2), libthunarx-3-0 (>= 1.7.0)
 Recommends: xarchiver (>= 0.3.9.2beta2-2) | ark | file-roller | engrampa
-Filename: pool/main/thunar-archive-plugin_0.5.3-1_amd64.deb
+Filename: ./thunar-archive-plugin_0.5.3-1_amd64.deb
 Size: 74344
 MD5sum: 68fd068440d0926c03233029eb0553e9
 SHA1: 886932378d5ddcc6b4b289ac8c9116d1fd091943
@@ -1363,7 +1363,7 @@ Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 495
 Depends: thunar, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.14), libglib2.0-0t64 (>= 2.32.0), libgtk-3-0t64 (>= 3.16.2), libtag-c2 (>= 2.0), libthunarx-3-0 (>= 1.7.0)
-Filename: pool/main/thunar-media-tags-plugin_0.4.0-2+b1_amd64.deb
+Filename: ./thunar-media-tags-plugin_0.4.0-2+b1_amd64.deb
 Size: 60912
 MD5sum: 7e8e2bff666a05244ae0402a6412d34e
 SHA1: 07cb2709c41e070f097eb22f8452bc02a3fa02be
@@ -1382,7 +1382,7 @@ Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 896
 Depends: exo-utils, thunar, libc6 (>= 2.34), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.16.2), libgudev-1.0-0 (>= 146), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libxfce4ui-2-0 (>= 4.15.1), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0)
-Filename: pool/main/thunar-volman_4.20.0-1_amd64.deb
+Filename: ./thunar-volman_4.20.0-1_amd64.deb
 Size: 127532
 MD5sum: 475b4925f0ac2a0f2f5d3bf87c7508c4
 SHA1: 9c24a2877626c20275ac3e14c6ed1eca35a21539
@@ -1401,7 +1401,7 @@ Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 378
 Depends: tumbler-common (= 4.20.0-1), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libfreetype6 (>= 2.2.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0), libjpeg62-turbo (>= 1.3.1), libpng16-16t64 (>= 1.6.2), libpoppler-glib8t64 (>= 0.85.0), libtumbler-1-0t64 (>= 4.17.2), libxfce4util7 (>= 4.17.1)
 Suggests: tumbler-plugins-extra
-Filename: pool/main/tumbler_4.20.0-1_amd64.deb
+Filename: ./tumbler_4.20.0-1_amd64.deb
 Size: 87968
 MD5sum: 60f9dcc02b3521a0a52b60cffab37850
 SHA1: 61fdc6a0bdb0f1103bad3a4961ec35b9879dd511
@@ -1421,7 +1421,7 @@ Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
 Installed-Size: 3045
 Depends: init-system-helpers (>= 1.52), libatkmm-1.6-1v5 (>= 2.28.4), libc6 (>= 2.38), libcairomm-1.0-1v5 (>= 1.14.5), libdbusmenu-gtk3-4 (>= 0.4.2), libevdev2 (>= 0.9.1), libfmt10 (>= 10.1.1+ds1), libgcc-s1 (>= 4.3), libglib2.0-0t64 (>= 2.83.0), libglibmm-2.4-1t64 (>= 2.66.7), libgtk-3-0t64 (>= 3.21.5), libgtk-layer-shell0 (>= 0.9.0), libgtkmm-3.0-1t64 (>= 3.24.9), libinput10 (>= 0.15.0), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libjsoncpp26 (>= 1.9.6), libmpdclient2t64 (>= 2.0), libnl-3-200 (>= 3.2.27), libnl-genl-3-200 (>= 3.2.7), libpipewire-0.3-0t64 (>= 0.3.1), libplayerctl2 (>= 2.4.1), libpulse0 (>= 0.99.1), libsigc++-2.0-0v5 (>= 2.8.0), libsndio7.0 (>= 1.8.1), libspdlog1.15-fmt10, libstdc++6 (>= 14), libudev1 (>= 183), libupower-glib3 (>= 0.99.8), libwayland-client0 (>= 1.20.0), libwireplumber-0.5-0 (>= 0.4.81), libxkbregistry0 (>= 1.0.0)
 Suggests: fonts-font-awesome, gir1.2-playerctl-2.0, libappindicator3-1, python3:any, sway
-Filename: pool/main/waybar_0.12.0-1_amd64.deb
+Filename: ./waybar_0.12.0-1_amd64.deb
 Size: 963576
 MD5sum: 7e9f1079e545ef8b35cab74f0657d4f3
 SHA1: e72861aa9181921af665fac526820880f5ae24c6
@@ -1446,7 +1446,7 @@ Suggests: libspa-0.2-bluetooth, libspa-0.2-libcamera, wireplumber-doc
 Conflicts: pipewire-media-session
 Breaks: asahi-audio (<< 2.0)
 Replaces: pipewire-media-session
-Filename: pool/main/wireplumber_0.5.8-2_amd64.deb
+Filename: ./wireplumber_0.5.8-2_amd64.deb
 Size: 106952
 MD5sum: 7ff70740161e608b02ab32fd395a8600
 SHA1: e3c5b4d9202e5a1fa2bf08e3b0878c5b61c08748
@@ -1469,7 +1469,7 @@ Architecture: amd64
 Maintainer: Sway and related packages team <team+swaywm@tracker.debian.org>
 Installed-Size: 168
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpango-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0)
-Filename: pool/main/wofi_1.4.1-1+b2_amd64.deb
+Filename: ./wofi_1.4.1-1+b2_amd64.deb
 Size: 66280
 MD5sum: c806da62a98b9e67b20516fb63b4e244
 SHA1: c701e581a19e7c5f4c10e1b36a6d458e492ed5c9
@@ -1495,7 +1495,7 @@ Installed-Size: 3903
 Depends: libc6 (>= 2.34), libdbus-1-3 (>= 1.10), libnl-3-200 (>= 3.2.21), libnl-genl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.4.0), libpcsclite1 (>= 1.0.0), libreadline8t64 (>= 6.0), libssl3t64 (>= 3.0.0), adduser
 Suggests: wpagui, libengine-pkcs11-openssl
 Breaks: network-manager (<< 1.36.4-2~)
-Filename: pool/main/wpasupplicant_2%3a2.10-24+deb13u2_amd64.deb
+Filename: ./wpasupplicant_2%3a2.10-24+deb13u2_amd64.deb
 Size: 1427508
 MD5sum: d5aafb1a787e19014c21f58836b116d4
 SHA1: 3a6f3f5fba9176132bbfaaba14dce00e25fa40a5
@@ -1517,7 +1517,7 @@ Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 559
 Depends: libc6 (>= 2.38), libice6 (>= 1:1.0.0), libx11-6, libxaw7 (>= 2:1.0.16), libxcursor1 (>> 1.1.2), libxext6, libxi6, libxmu6 (>= 2:1.1.3), libxmuu1 (>= 2:1.1.3), libxrandr2 (>= 2:1.5.0), libxt6t64, libxxf86vm1, cpp
 Suggests: nickle, cairo-5c, xorg-docs-core
-Filename: pool/main/x11-xserver-utils_7.7+11_amd64.deb
+Filename: ./x11-xserver-utils_7.7+11_amd64.deb
 Size: 163404
 MD5sum: d8ae41d786059168ea5b32aeff7d8776
 SHA1: fd29c3fe9a84f139208612e881ae6ddd284c9e77
@@ -1556,7 +1556,7 @@ Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.
 Installed-Size: 2169
 Depends: bubblewrap, default-dbus-session-bus | dbus-session-bus, fuse3, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, init-system-helpers (>= 1.52), libc6 (>= 2.38), libfuse3-4 (>= 3.17.1~rc0), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0t64 (>= 2.83.0), libgstreamer-plugins-base1.0-0 (>= 1.4.0), libgstreamer1.0-0 (>= 1.0.0), libgudev-1.0-0 (>= 146), libjson-glib-1.0-0 (>= 1.5.2), libpipewire-0.3-0t64 (>= 0.3.1), libsystemd0
 Recommends: librsvg2-common
-Filename: pool/main/xdg-desktop-portal_1.20.3+ds-1_amd64.deb
+Filename: ./xdg-desktop-portal_1.20.3+ds-1_amd64.deb
 Size: 408456
 MD5sum: 561e07c90e133f980d73c685b8944d99
 SHA1: 9c3f92dbeda0a3a929095d093999af6ce82a7b0a
@@ -1591,7 +1591,7 @@ Installed-Size: 715
 Depends: dbus-user-session | dbus-x11, gsettings-desktop-schemas, xdg-desktop-portal (>= 1.14.0), libc6 (>= 2.34), libfontconfig1 (>= 2.12.6), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.5)
 Suggests: accountsservice, evince, xdg-desktop-portal-gnome
 Provides: xdg-desktop-portal-backend (= 1.14.0)
-Filename: pool/main/xdg-desktop-portal-gtk_1.15.3-1_amd64.deb
+Filename: ./xdg-desktop-portal-gtk_1.15.3-1_amd64.deb
 Size: 127524
 MD5sum: 57f7901f3f55226b94cb5db8b86ee963
 SHA1: 7332cbee9caa8c3ada154fb9d75a99b1f1376eae
@@ -1615,7 +1615,7 @@ Installed-Size: 136
 Depends: libc6 (>= 2.34), libdrm2 (>= 2.4.109), libgbm1 (>= 21.3.0~rc1), libinih1 (>= 40), libpipewire-0.3-0t64 (>= 0.3.1), libsystemd0 (>= 243), libwayland-client0 (>= 1.20.0), xdg-desktop-portal, pipewire
 Recommends: slurp | wofi | bemenu
 Provides: xdg-desktop-portal-backend
-Filename: pool/main/xdg-desktop-portal-wlr_0.7.1-2_amd64.deb
+Filename: ./xdg-desktop-portal-wlr_0.7.1-2_amd64.deb
 Size: 44212
 MD5sum: aba44d9cb4475c0483260e61be46520d
 SHA1: c75cb4725202f629e64ed7f737e545c85a021f49
@@ -1634,7 +1634,7 @@ Architecture: amd64
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 375
 Depends: libc6 (>= 2.34)
-Filename: pool/main/xdg-user-dirs_0.18-2_amd64.deb
+Filename: ./xdg-user-dirs_0.18-2_amd64.deb
 Size: 53244
 MD5sum: 897b41b863f5f0c1cded369a563ef314
 SHA1: 72dbc11971a5ce24b340950c60f2ce7c6cbaf2bb
@@ -1661,7 +1661,7 @@ Architecture: amd64
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 663
 Depends: libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.38.0), libgtk-3-0t64 (>= 3.21.5), libwnck-3-0 (>= 3.4.7), libx11-6, libxfce4ui-2-0 (>= 4.11.1), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxmu6 (>= 2:1.1.3)
-Filename: pool/main/xfce4-taskmanager_1.5.8-1_amd64.deb
+Filename: ./xfce4-taskmanager_1.5.8-1_amd64.deb
 Size: 119980
 MD5sum: d0dec2adf935b86bf77172edfa351538
 SHA1: f2c5d2cc768f494c228f1ebbcdeb025aaa2d80c6
@@ -1684,7 +1684,7 @@ Architecture: amd64
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 2472
 Depends: xserver-common, libc6 (>= 2.38), libdecor-0-0 (>= 0.1.0), libdrm2 (>= 2.4.116), libepoxy0 (>= 1.5.2), libgbm1 (>= 21.3.0~rc1), libgcrypt20 (>= 1.11.0), libgl1, libpixman-1-0 (>= 0.30.0), libtirpc3t64 (>= 1.0.2), libwayland-client0 (>= 1.20.0), libxau6 (>= 1:1.0.11), libxcvt0 (>= 0.1.0), libxdmcp6, libxfont2 (>= 1:2.0.1), libxshmfence1
-Filename: pool/main/xwayland_2%3a24.1.6-1_amd64.deb
+Filename: ./xwayland_2%3a24.1.6-1_amd64.deb
 Size: 904212
 MD5sum: 8547ebf95c34cc8098a15d30f1a73422
 SHA1: 4e31c91efbee3a4cbaeae8c0962c19dba7c5176c
@@ -1696,4 +1696,31 @@ Description: X server for running X clients under Wayland
  This package provides an X server running on top of wayland, using wayland
  input devices for input and forwarding either the root window or individual
  top-level windows as wayland surfaces.
+
+Package: zram-tools
+Version: 0.3.7-1
+Architecture: all
+Maintainer: Jonathan Carter <jcc@debian.org>
+Installed-Size: 29
+Depends: bc
+Filename: ./zram-tools_0.3.7-1_all.deb
+Size: 6456
+MD5sum: 73a5a60f110298ff03bbb0c2b05a044f
+SHA1: b00598e4f9fe378ee155e29ba1dd34e3cc8ac960
+SHA256: 2c14b4bf37f84197cd0f6b8928d3b44009e524ef9a0b26bbd8028d65e746af6a
+Section: utils
+Priority: optional
+Homepage: https://github.com/highvoltage/zram-tools
+Description: utilities for working with zram
+ zram is a Linux kernel module that allows you to set up compressed
+ filesystems in RAM.
+ .
+ zram-tools uses this module to set up compressed swap space.
+ This is useful on systems with low memory or servers
+ running a large amount of services with data that's easily swappable
+ but that you may wish to swap back fast without sacrificing disk
+ bandwidth.
+ .
+ By default it allocates a maximum of 50% of memory, although it only
+ uses what it needs. You can configure this in /etc/default/zramswap.
 

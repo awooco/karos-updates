@@ -8,15 +8,22 @@
 ## 1. Build local packages
 ```bash
 mkdir -p pool/main
-dpkg-deb --build --root-owner-group src/karos pool/main/karos-config_1.0.1_all.deb
+dpkg-deb --build --root-owner-group src1/karos pool/main/karos-config_1.1_all.deb
 ```
+## 2. Build system packages
+```bash
+mkdir -p pool/main
+dpkg-deb --build --root-owner-group src2/karos pool/main/karos-system_1.1_all.deb
+```
+
 
 ## 2. Download `.deb` packages from `packages.txt`
 ```bash
 (cd pool/main && xargs -n 1 -a ../../packages.txt apt download)
 ```
 
-### Fallback (if older Debian 12 package names are not found on Debian 13+)
-```bash
-(cd pool/main && sed -e 's/^libgtk-3-0\(/libgtk-3-0t64/' -e 's/^libappindicator3-1\)/libayatana-appindicator3-1/' ../../packages.txt | xargs -n 1 apt download)
-```
+## packages.gz file build
+dpkg-scanpackages --multiversion . > Packages
+gzip -k -f Packages
+apt-ftparchive release . > Release
+gpg --default-key "replace-this-with-private-key --clearsign -o InRelease Release

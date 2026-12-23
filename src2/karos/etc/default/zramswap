@@ -1,0 +1,8 @@
+# Use zstd for fast, high-ratio compression
+ALGO=zstd
+
+# Allocate up to 50% of physical RAM for compressed swap
+PERCENT=50
+
+# High priority so ZRAM is always used before any slow disk swap
+PRIORITY=80

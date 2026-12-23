@@ -1,0 +1,49 @@
+#!/bin/bash
+
+while true; do
+    CHOICE=$(whiptail --title "System Recovery Assistant" \
+        --menu "Choose a recovery task (Close to use desktop normally):" 16 65 5 \
+        "1" "Reinstall OS (Launch Calamares)" \
+        "2" "Repair Bootloader / Chroot into Installed System" \
+        "3" "Manage Disk Partitions (GParted)" \
+        "4" "Open Terminal" \
+        "5" "Exit to Desktop" 3>&1 1>&2 2>&3)
+
+    case $CHOICE in
+        1)
+            sudo calamares &
+            exit 0
+            ;;
+        2)
+            # Interactive helper to mount the root partition and chroot
+            clear
+            lsblk -o NAME,SIZE,FSTYPE,LABEL,MOUNTPOINT
+            echo ""
+            read -p "Enter your installed ROOT partition (e.g., /dev/nvme0n1p3 or /dev/sda3): " ROOT_PART
+            read -p "Enter your EFI partition (e.g., /dev/nvme0n1p1 or leave blank if BIOS): " EFI_PART
+
+            sudo mount "$ROOT_PART" /mnt
+            [ -n "$EFI_PART" ] && sudo mount "$EFI_PART" /mnt/boot/efi
+            for dir in /dev /dev/pts /proc /sys /run; do sudo mount --bind "$dir" "/mnt$dir"; done
+
+            echo "Entering chroot. Run 'update-grub' or 'grub-install', then type 'exit' when done."
+            sudo chroot /mnt /bin/bash
+
+            # Cleanup mounts on exit
+            for dir in /run /sys /proc /dev/pts /dev; do sudo umount -lf "/mnt$dir"; done
+            [ -n "$EFI_PART" ] && sudo umount -lf /mnt/boot/efi
+            sudo umount -lf /mnt
+            read -p "Done! Press Enter to return to menu..."
+            ;;
+        3)
+            sudo gparted &
+            ;;
+        4)
+            foot & # Replace 'foot' with your labwc terminal (e.g., alacritty, kitty, lxterminal)
+            exit 0
+            ;;
+        *)
+            exit 0
+            ;;
+    esac
+done

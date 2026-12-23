@@ -1,0 +1,103 @@
+#!/bin/bash
+set -e
+
+# 1. Ensure script is run as root
+if [ "$EUID" -ne 0 ]; then
+    echo "Error: Please run as root (e.g., sudo update-recovery <path-or-url-to.iso>)"
+    exit 1
+fi
+
+# 2. Prevent running while currently booted INTO the recovery partition
+if grep -q "live-media-path=/live" /proc/cmdline; then
+    echo "Error: You are currently booted into the Recovery partition."
+    echo "Boot into your normal installed system before updating /recovery."
+    exit 1
+fi
+
+# 3. Verify /recovery is mounted
+if ! mountpoint -q /recovery; then
+    echo "Attempting to mount /recovery..."
+    mount /recovery || { echo "Error: /recovery partition not found or not in /etc/fstab."; exit 1; }
+fi
+
+# 4. Handle input (local ISO file or remote URL)
+SOURCE="$1"
+if [ -z "$SOURCE" ]; then
+    echo "Usage: sudo update-recovery <path-to-new.iso | https://url-to-new.iso>"
+    exit 1
+fi
+
+WORK_DIR=$(mktemp -d /tmp/recovery-update.XXXXXX)
+ISO_MNT="$WORK_DIR/iso"
+mkdir -p "$ISO_MNT"
+
+cleanup() {
+    umount -lf "$ISO_MNT" 2>/dev/null || true
+    rm -rf "$WORK_DIR"
+    rm -rf /recovery/live.new
+}
+trap cleanup EXIT
+
+if [[ "$SOURCE" =~ ^https?:// ]]; then
+    echo "Downloading ISO from $SOURCE..."
+    ISO_PATH="$WORK_DIR/release.iso"
+    curl -fL --progress-bar "$SOURCE" -o "$ISO_PATH"
+else
+    if [ ! -f "$SOURCE" ]; then
+        echo "Error: File not found: $SOURCE"
+        exit 1
+    fi
+    ISO_PATH="$SOURCE"
+fi
+
+# 5. Mount and validate the ISO
+echo "Mounting ISO and verifying live-build contents..."
+mount -o loop,ro "$ISO_PATH" "$ISO_MNT"
+
+if [ ! -f "$ISO_MNT/live/filesystem.squashfs" ]; then
+    echo "Error: Invalid ISO. Could not find /live/filesystem.squashfs inside image."
+    exit 1
+fi
+
+# 6. Check available space on /recovery
+REQUIRED_KB=$(du -sk "$ISO_MNT/live" | awk '{print $1}')
+AVAIL_KB=$(df -k --output=avail /recovery | tail -n1)
+# Require space for new copy + ~100MB safety margin (removes old copy first if tight)
+if [ "$AVAIL_KB" -lt $((REQUIRED_KB + 102400)) ]; then
+    echo "Notice: Limited space on /recovery; clearing old recovery files before copying..."
+    rm -rf /recovery/live
+fi
+
+# 7. Copy new live files safely
+echo "Copying new recovery system to /recovery/live..."
+mkdir -p /recovery/live.new
+cp -a "$ISO_MNT/live/"* /recovery/live.new/
+sync
+
+rm -rf /recovery/live
+mv /recovery/live.new /recovery/live
+
+# 8. Update GRUB entry with new kernel/initrd filenames
+REC_DEV=$(findmnt -n -o SOURCE /recovery)
+REC_UUID=$(blkid -s UUID -o value "$REC_DEV")
+VMLINUZ=$(basename $(ls /recovery/live/vmlinuz* | head -n1))
+INITRD=$(basename $(ls /recovery/live/initrd* | head -n1))
+
+cat <<EOF > /etc/grub.d/40_recovery
+#!/bin/sh
+exec tail -n +3 \$0
+menuentry "Debian Live Recovery" --class recovery {
+    insmod part_gpt
+    insmod fat
+    insmod ext2
+    search --no-floppy --fs-uuid --set=root ${REC_UUID}
+    linux /live/${VMLINUZ} boot=live components live-media-path=/live quiet splash
+    initrd /live/${INITRD}
+}
+EOF
+
+chmod +x /etc/grub.d/40_recovery
+echo "Updating GRUB configuration..."
+update-grub
+
+echo "Success! Recovery partition has been updated."

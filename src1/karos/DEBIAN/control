@@ -3,5 +3,5 @@ Version: 1.0.0
 Section: misc
 Priority: optional
 Architecture: all
-Maintainer: KarOS Team <admin@karos.local>
+Maintainer: KarOS Team <jameskuyt655@gmail.com>
 Description: Custom system configurations, polkit rules, and assets for KarOS
