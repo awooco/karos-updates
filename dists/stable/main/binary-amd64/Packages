@@ -50,19 +50,6 @@ Description: Fast, cross-platform, OpenGL terminal emulator
  rather than reimplementing their functionality, it manages to provide a
  flexible set of features with high performance.
 
-Package: app-template2
-Version: 1.0.0
-Architecture: amd64
-Maintainer: Builder <builder@example.com>
-Filename: pool/main/app-template2-linux-x86_64.deb
-Size: 12079688
-MD5sum: fc73a914cc2e953e1e689b280f9aa092
-SHA1: c2e39b58526a22aba9e417ef9b9c8d791393652a
-SHA256: 1b3ce9bff33c8a02caabffbeb3f0039887314d8f759945b210de09c9f71ea25d
-Section: base
-Priority: optional
-Description: A Python Tkinter application built with PyInstaller.
-
 Package: broadcom-sta-dkms
 Source: broadcom-sta
 Version: 6.30.223.271-26
@@ -535,28 +522,28 @@ Description: userspace virtual filesystem - fuse server
 Package: karos-config
 Version: 1.0.0
 Architecture: all
-Maintainer: KarOS Team <admin@karos.local>
-Filename: pool/main/karos-config_1.0.1_all.deb
-Size: 34188196
-MD5sum: 0ad75638be1ccaddc3a978d4cf87868c
-SHA1: 0fe66c92f992979b1c46578bcde9304e155fb782
-SHA256: b3c8b95c910e49392ae230b349687044dd6dc9e05ad79ea798a545bf8b52e62b
+Maintainer: KarOS Team <jameskuyt655@gmail.com>
+Filename: pool/main/karos-config_1.1_all.deb
+Size: 34188200
+MD5sum: 24318b739c4f69db752b2f594bd45447
+SHA1: 0defcd1754605d10eab4c5a55c2bfe8ac778dde6
+SHA256: e04c6d32a002adbdc2808b6562644bb439f73ebc71318e02ad8323f53c9ef2ee
 Section: misc
 Priority: optional
 Description: Custom system configurations, polkit rules, and assets for KarOS
 
-Package: karos-config
-Version: 1.0.0
+Package: karos-system
+Version: 1.1
 Architecture: all
-Maintainer: KarOS Team <admin@karos.local>
-Filename: pool/main/karos-config_1.0.0_all.deb
-Size: 34190412
-MD5sum: 4d6ac4b25d4c0d94a88fc6031897975d
-SHA1: df63d0a4e2efad6aa9748bf280270adfced61d1c
-SHA256: fd92cae4ab1d1725493103de92fd2bdc7ae6df3000d0b0fecac86bfe65f7e98d
+Maintainer: KarOS Team <jameskuyt655@gmail.com>
+Filename: pool/main/karos-system_1.1_all.deb
+Size: 4260
+MD5sum: efe11bdae6c4a3bec600182b43dc253f
+SHA1: ea35ef098ed7d96d2f5244aef528b1d4655f9d50
+SHA256: 5f16adb5b913b6d6be02d5f6cc4769a3372dcf54af9680f663c1cc0cbe473aa5
 Section: misc
 Priority: optional
-Description: Custom system configurations, polkit rules, and assets for KarOS
+Description: the system for karos
 
 Package: kf6-breeze-icon-theme
 Source: kf6-breeze-icons
@@ -1709,4 +1696,31 @@ Description: X server for running X clients under Wayland
  This package provides an X server running on top of wayland, using wayland
  input devices for input and forwarding either the root window or individual
  top-level windows as wayland surfaces.
+
+Package: zram-tools
+Version: 0.3.7-1
+Architecture: all
+Maintainer: Jonathan Carter <jcc@debian.org>
+Installed-Size: 29
+Depends: bc
+Filename: pool/main/zram-tools_0.3.7-1_all.deb
+Size: 6456
+MD5sum: 73a5a60f110298ff03bbb0c2b05a044f
+SHA1: b00598e4f9fe378ee155e29ba1dd34e3cc8ac960
+SHA256: 2c14b4bf37f84197cd0f6b8928d3b44009e524ef9a0b26bbd8028d65e746af6a
+Section: utils
+Priority: optional
+Homepage: https://github.com/highvoltage/zram-tools
+Description: utilities for working with zram
+ zram is a Linux kernel module that allows you to set up compressed
+ filesystems in RAM.
+ .
+ zram-tools uses this module to set up compressed swap space.
+ This is useful on systems with low memory or servers
+ running a large amount of services with data that's easily swappable
+ but that you may wish to swap back fast without sacrificing disk
+ bandwidth.
+ .
+ By default it allocates a maximum of 50% of memory, although it only
+ uses what it needs. You can configure this in /etc/default/zramswap.
 
