@@ -536,6 +536,19 @@ Package: karos-config
 Version: 1.0.0
 Architecture: all
 Maintainer: KarOS Team <admin@karos.local>
+Filename: pool/main/karos-config_1.0.1_all.deb
+Size: 34188196
+MD5sum: 0ad75638be1ccaddc3a978d4cf87868c
+SHA1: 0fe66c92f992979b1c46578bcde9304e155fb782
+SHA256: b3c8b95c910e49392ae230b349687044dd6dc9e05ad79ea798a545bf8b52e62b
+Section: misc
+Priority: optional
+Description: Custom system configurations, polkit rules, and assets for KarOS
+
+Package: karos-config
+Version: 1.0.0
+Architecture: all
+Maintainer: KarOS Team <admin@karos.local>
 Filename: pool/main/karos-config_1.0.0_all.deb
 Size: 34190412
 MD5sum: 4d6ac4b25d4c0d94a88fc6031897975d
