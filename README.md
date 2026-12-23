@@ -3,6 +3,8 @@
 * this is the apt repo for karos
 * current codename is sottish foldy
 
+
+# commands to build the apt repo (mostly so i don't forget the commands)
 ## 1. Build local packages
 ```bash
 mkdir -p pool/main
