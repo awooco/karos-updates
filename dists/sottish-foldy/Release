@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: sottish-foldy
+Components: main
+Date: Wed, 23 Dec 2026 19:11:26 +0000
+Description: Karos Sottish Foldy
+Label: Karos
+Origin: Karos
+Suite: sottish-foldy
+MD5Sum:
+ 7a17cf55f3972b2165c14d262f5c1454              181 Release
+ 993f59930c024ada36a60eb728c37d30            87432 main/binary-amd64/Packages
+ 77f92478e9dbe4a9add75aa3b2128609            28036 main/binary-amd64/Packages.gz
+SHA1:
+ b0eb6d6cde9f0eababcfe5a640fade2cd97c01f3              181 Release
+ b3a6e49f602733696b3916eb6665ddb41a24d594            87432 main/binary-amd64/Packages
+ f205f34a59b94e8df3e2b21f4dee23775fa63d8c            28036 main/binary-amd64/Packages.gz
+SHA256:
+ ea0744092bd0ec47b1e6143049c56f3a1228fe866a6538f042de20281a05737c              181 Release
+ e36638dd8d2a9df57b0de6d06d630d9e01db232c49dcabb73b2a2ee364c2e56d            87432 main/binary-amd64/Packages
+ abe2afaf861b2d9fd012a08acf3010d878f30b51c6243840bcf15dd08afed76a            28036 main/binary-amd64/Packages.gz
+SHA512:
+ 22f036bdd9c0f32ba33e7b35f7723660383207cc4d4e331881463dc46bfd0202a3889157e6ec5dd1224da63bcc51d6b1fff28f7799694b6ad05572c288d5b099              181 Release
+ c529351aa59f309cf738480c32e54f9911f106f81250162c2086964831ea528ad675aa6f65c50dd3250b2bb7e4985d47c712656f684c368c660444cef41aee6c            87432 main/binary-amd64/Packages
+ 25f7d194d504ae2846d4fc1b906519797778fec428cb21fe6ecef9c912b7d3767440f4a6ad105deffa45fd64f37efd491c9ec30763cb7656d7c59bffeb980501            28036 main/binary-amd64/Packages.gz

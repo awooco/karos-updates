@@ -1,6 +1,7 @@
 # karos-updates
 * apt repo currently hopefully has the debain 14 testing branch 
 * this is the apt repo for karos
+* current codename is sottish foldy
 
 ## 1. Build local packages
 ```bash
