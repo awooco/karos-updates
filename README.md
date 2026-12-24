@@ -4,6 +4,7 @@
 * current codename is sottish foldy
 * some of the karos debs are not in the os iso
 * so to fix issues try running the apt install eg ```karos-config``` to fix the issues (i dont know why is not working still figuring it out just wont install during building iso)
+* somethings may require an reinstall like adding recovery mode since that needs to be via usb. or maybe you allready added recovery mode and apt repo changed so just recovery mode after running the ```sudo /usr/local/sbin/update-recovery``` command since most things need an reinstall like also apt configs that can't be configured easy requiring redownloading iso
 
 
 # commands to build the apt repo (mostly so i don't forget the commands)
