@@ -2,20 +2,16 @@
 * apt repo currently hopefully has the debain 14 testing branch 
 * this is the apt repo for karos
 * current codename is sottish foldy
+* some of the karos debs are not in the os iso
+* so to fix issues try running the apt install eg ```karos-config``` to fix the issues
 
 
 # commands to build the apt repo (mostly so i don't forget the commands)
-## 1. Build local packages
+## 1. Build os packages
 ```bash
 mkdir -p pool/main
-dpkg-deb --build --root-owner-group src1/karos pool/main/karos-config_1.1_all.deb
+dpkg-deb --build --root-owner-group src1/karos pool/main/karos-config_1.1.1_all.deb
 ```
-## 2. Build system packages
-```bash
-mkdir -p pool/main
-dpkg-deb --build --root-owner-group src2/karos pool/main/karos-system_1.1_all.deb
-```
-
 
 ## 2. Download `.deb` packages from `packages.txt`
 ```bash

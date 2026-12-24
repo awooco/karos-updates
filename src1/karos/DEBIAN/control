@@ -1,7 +1,8 @@
-Package: karos-config
-Version: 1.0.0
+Package: karos-system
+Version: 1.2
 Section: misc
 Priority: optional
 Architecture: all
+Depends: grub2-common
 Maintainer: KarOS Team <jameskuyt655@gmail.com>
-Description: Custom system configurations, polkit rules, and assets for KarOS
+Description: the grub and packages for karos

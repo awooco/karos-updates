@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+if [ "$1" = "configure" ] && command -v update-grub >/dev/null 2>&1; then
+    # Only run on installed systems where /boot/grub is mounted and writable
+    if [ -d /boot/grub ] && [ ! -d /run/live/medium ]; then
+        update-grub
+    fi
+fi
+
+exit 0
