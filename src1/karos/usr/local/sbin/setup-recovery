@@ -1,0 +1,75 @@
+#!/bin/bash
+set -euo pipefail
+
+# Find the partition mounted at /recovery in the target environment
+REC_DEV=$(findmnt -n -o SOURCE /recovery || true)
+if [ -z "$REC_DEV" ]; then
+    echo "No /recovery partition configured; skipping recovery setup."
+    exit 0
+fi
+
+REC_UUID=$(blkid -s UUID -o value "$REC_DEV")
+if [ -z "$REC_UUID" ]; then
+    echo "Error: Could not determine UUID for $REC_DEV"
+    exit 1
+fi
+
+TEMP_MNT="/tmp/live_med"
+MOUNTED_TEMP=0
+
+cleanup() {
+    if [ "$MOUNTED_TEMP" -eq 1 ] && mountpoint -q "$TEMP_MNT"; then
+        umount "$TEMP_MNT" || true
+    fi
+    rmdir "$TEMP_MNT" 2>/dev/null || true
+}
+trap cleanup EXIT
+
+# Locate the live medium (bind-mounted or direct)
+LIVE_MED="/run/live/medium"
+if [ ! -f "$LIVE_MED/live/filesystem.squashfs" ]; then
+    MED_DEV=$(blkid -t LABEL="DEBIAN_LIVE" -o device | head -n1 || true)
+    if [ -z "$MED_DEV" ]; then
+        MED_DEV=$(blkid -t TYPE="iso9660" -o device | head -n1 || true)
+    fi
+
+    if [ -z "$MED_DEV" ] || [ ! -b "$MED_DEV" ]; then
+        echo "Error: Could not find a valid live medium device for /recovery."
+        exit 1
+    fi
+
+    mkdir -p "$TEMP_MNT"
+    mount -o ro "$MED_DEV" "$TEMP_MNT"
+    MOUNTED_TEMP=1
+    LIVE_MED="$TEMP_MNT"
+fi
+
+if [ ! -f "$LIVE_MED/live/filesystem.squashfs" ]; then
+    echo "Error: filesystem.squashfs not found under $LIVE_MED/live."
+    exit 1
+fi
+
+# Copy live-build artifacts to /recovery
+mkdir -p /recovery/live
+cp -a "$LIVE_MED/live/"* /recovery/live/
+
+# Detect exact kernel and initrd filenames (handles version suffixes)
+VMLINUZ=$(basename "$(ls /recovery/live/vmlinuz* | head -n1)")
+INITRD=$(basename "$(ls /recovery/live/initrd* | head -n1)")
+
+# Create the custom GRUB entry
+cat <<EOF > /etc/grub.d/40_recovery
+#!/bin/sh
+exec tail -n +3 \$0
+menuentry "Debian Live Recovery" --class recovery {
+    insmod part_gpt
+    insmod fat
+    insmod ext2
+    search --no-floppy --fs-uuid --set=root ${REC_UUID}
+    linux /live/${VMLINUZ} boot=live components live-media-path=/live quiet splash
+    initrd /live/${INITRD}
+}
+EOF
+
+chmod +x /etc/grub.d/40_recovery
+update-grub

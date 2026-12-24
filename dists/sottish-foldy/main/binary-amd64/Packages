@@ -3,11 +3,11 @@ Version: 1.2
 Architecture: all
 Maintainer: KarOS Team <jameskuyt655@gmail.com>
 Depends: grub2-common
-Filename: ./pool/main/karos-config_1.1_all.deb
-Size: 34191864
-MD5sum: df0965728470bcb77a0ef661075d15e4
-SHA1: edd18f7af95fbe1467f1fd62b7576018eb556deb
-SHA256: 5804acc39ab3354306cf45522c86bcbfa4d80059908232fce70df4a741a941a8
+Filename: ./pool/main/karos-config_1.1.1_all.deb
+Size: 34191296
+MD5sum: c6f60293d3f03354326c5cc3fab510aa
+SHA1: 92a1af7c351eb11bc3e476df86043fbca14740ec
+SHA256: dc010a3f3b92c5400fd235f7362a0e909ba4d1499eda3f98dfb969adbca6c92b
 Section: misc
 Priority: optional
 Description: the grub and packages for karos

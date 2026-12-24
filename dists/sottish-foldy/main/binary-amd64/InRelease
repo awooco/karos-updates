@@ -1,49 +1,49 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Thu, 24 Dec 2026 01:15:44 +0000
+Date: Thu, 24 Dec 2026 20:33:35 +0000
 MD5Sum:
- 391ea0bc848bceabcb39283900261651              425 Packages
- 374e601742c6e737b46e49099ea01691              346 Packages.gz
- ca3222b1a00e66de2758f321c013c113               38 Release
- e377d082479b95045f1ecccfebc8e8b9            87823 dists/sottish-foldy/main/binary-amd64/Packages
- d411262923ab0bf546baa777b873be5f            28387 dists/sottish-foldy/main/binary-amd64/Packages.gz
- 490d42a9642497f7e5d857ed1d2f209b             1204 dists/sottish-foldy/main/binary-amd64/Release
+ 1ddde04914a96a122b8e71dd03f05465              427 Packages
+ 3a621f4f46063fa02c759af45b79a5e5              345 Packages.gz
+ 6d4e424951dcef9aa72d8abfd165f125               38 Release
+ 391ea0bc848bceabcb39283900261651              425 dists/sottish-foldy/main/binary-amd64/Packages
+ 374e601742c6e737b46e49099ea01691              346 dists/sottish-foldy/main/binary-amd64/Packages.gz
+ eb4f4f4de91e8d143b5adb5830187398             2796 dists/sottish-foldy/main/binary-amd64/Release
 SHA1:
- 386f630dabe20fe01050e3a31f15dce7be6d1a63              425 Packages
- eb9750ddc2d4b56cf397927f43ba14a261c46262              346 Packages.gz
- 7d89e816725b2aa9df27f2f87515b53912307813               38 Release
- 6b9892172522475a53754718219582639a2eaa71            87823 dists/sottish-foldy/main/binary-amd64/Packages
- b0212177aeed164091d1949797c72d670a619252            28387 dists/sottish-foldy/main/binary-amd64/Packages.gz
- 164394edb309e7fd79633ae2992a85ce8d37d3ec             1204 dists/sottish-foldy/main/binary-amd64/Release
+ cac9f2ac651aa68309077064dc2aa23a1840c973              427 Packages
+ e27b8fa7d65cb2f94334d96ebfbca1fa70289481              345 Packages.gz
+ 09946a2b091824a3a5f8f2e319bda624cb2a0e00               38 Release
+ 386f630dabe20fe01050e3a31f15dce7be6d1a63              425 dists/sottish-foldy/main/binary-amd64/Packages
+ eb9750ddc2d4b56cf397927f43ba14a261c46262              346 dists/sottish-foldy/main/binary-amd64/Packages.gz
+ 18e154364c90a45e67911fd1df90b85b3029fb94             2796 dists/sottish-foldy/main/binary-amd64/Release
 SHA256:
- 6f3e53122bb5bf93ed913dba42b247384694df94b17fbd95dff9a06605ffbb4f              425 Packages
- 0be852e31926c2c157f21f7da0821e3309ea3e0732873b38594f3a08cb5fee0e              346 Packages.gz
- 0c1dbcafa568342da426b72850fa7d254709d8f149b7418872d376beee406d5e               38 Release
- a2be6de883efb0ad46a1dbb1cbba1308cc4fc239a3581b23a3675a9c13a87a6e            87823 dists/sottish-foldy/main/binary-amd64/Packages
- d268768754c6d4f72dd72543fe848cefa97dddc07d3100c8d97fb452c86852dd            28387 dists/sottish-foldy/main/binary-amd64/Packages.gz
- 2acff2d8b8c2775594a7ef50b20819e809f1d927eb8a83b4cd46a0dda95985aa             1204 dists/sottish-foldy/main/binary-amd64/Release
+ d0e033fad5f755c4933c7daa084c921ec4390fd1e45fecb47309930a48af7b66              427 Packages
+ 21033b848843adec2610307817e04986e556b326138b2b29c0e320c5c38f6762              345 Packages.gz
+ 45ed2a6f5273771084ddb088c22e84bba95f5e61d4ba3fa56f03db39f97d2901               38 Release
+ 6f3e53122bb5bf93ed913dba42b247384694df94b17fbd95dff9a06605ffbb4f              425 dists/sottish-foldy/main/binary-amd64/Packages
+ 0be852e31926c2c157f21f7da0821e3309ea3e0732873b38594f3a08cb5fee0e              346 dists/sottish-foldy/main/binary-amd64/Packages.gz
+ 77eda1caa715362d0034f086f80575748671d03ebcca0b9812ed3fa93974e0ba             2796 dists/sottish-foldy/main/binary-amd64/Release
 SHA512:
- 544b7b983ed8ea1c06e89561c270fdfb5859f8f79303b9ab0f8247ef5dfb8ec4eeb739d9807c6f9c70c38a4ec198c4a0ea75743eb6f6533ded1c0758a80a435d              425 Packages
- 689b31b63ad4eb0d4d187e5be6c2e056c75e1910d94011c61ab2f591cdd21324ef693036489b7fa6123568ecd423120e6e1af42a00376a352776ad9653da5c72              346 Packages.gz
- 01acca49dc1dc8d2ce3ba334406962df9fef9630dcb4ff2906c2354fdfa4be20c307a5036740d89bd8c3996dceab4cb231b0b0e62f5e280680d276ef5b715002               38 Release
- 1bd63f5bb052954da24236e02d9be07875f8a49cdb83cfbd5dba143d9dde0268302c5ad144318791f8abef5660fb53643fd11fd354867096f0932cc790d0fbe5            87823 dists/sottish-foldy/main/binary-amd64/Packages
- 8f20f6684c31d1a2f95ad1e98692341f34c3732ab97796a16b6d642f577e17a1533830d807ad1932af8e83acf762afe6bdb4cee8ca5e610c958bd57cf841b75f            28387 dists/sottish-foldy/main/binary-amd64/Packages.gz
- dadd7fb6541766a18a444b20c3f65f3b010f820f7fb72d0dd56851c17171cb40e1ec0d6894dd8f3b5da4cec42243b86e81229d99139334146a3b375d40891477             1204 dists/sottish-foldy/main/binary-amd64/Release
+ 76594ddf29bf0d72da44ec6711e6bf4711efcb916096a681bfd9c29557fa6fac15b8b700bf7c85fac3e10ad3ddf9ee130c6b181936fc7c912d0c87f7e8b3a4b3              427 Packages
+ 93cdddfae4f263833a985139d1767506bcaaead13fb8332e14f6569e84469fba5f4296913c18cbfd0b6aed477f991053b8407d32b136a1ce4442309c95ae6c0a              345 Packages.gz
+ a51a833e7512b0a83684d51125f180e9bca5485907aab8eb3cb6d0f3df5874b63b80e746a0bdb5fc6553bc63e8e0048a6db91e0950bb1eddc1e1be599ac496a5               38 Release
+ 544b7b983ed8ea1c06e89561c270fdfb5859f8f79303b9ab0f8247ef5dfb8ec4eeb739d9807c6f9c70c38a4ec198c4a0ea75743eb6f6533ded1c0758a80a435d              425 dists/sottish-foldy/main/binary-amd64/Packages
+ 689b31b63ad4eb0d4d187e5be6c2e056c75e1910d94011c61ab2f591cdd21324ef693036489b7fa6123568ecd423120e6e1af42a00376a352776ad9653da5c72              346 dists/sottish-foldy/main/binary-amd64/Packages.gz
+ ebf56d1e73fb8c6f08eec407bd449fec99891242e8ce78676dcdef551efd98f3f87fc59defb7e90632111f941a4c13bffb088c86b2742423a9fc2b2a72e5889d             2796 dists/sottish-foldy/main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQJLBAEBCgA1FiEEb1PrEUNBgE/vrZE1tG5r/YD8VEIFAmsscnEXHGphbWVza3V5
-dDY1NUBnbWFpbC5jb20ACgkQtG5r/YD8VELZ8Q//U+BWnxJZX4I/vCR44SkvKjuj
-bkAkwYFod7NtVu+WZmfqX+ro7vkq12XNhCmdcGw+FkEri2rEXsFjaR1+CeZIUsKO
-+AFj+1TeSRD8/CpHvPtaRSI05IIP9DwKpcZrlqI4uvdvmDawMWt9Ig9srVqt49HE
-1zV3mNLm8S+9C0wKTyVinJYS6jc9csDT/LaNyeybTKidb8eyDPfuCNZ+lQ1A9K88
-AwWcoXWftilYttGcrv4DgLFf8EM8PJ6GKdTc6K0HOHTKIDVEtO66uIXru6g2YHl6
-iryV1F4wudnek2QAap6Zg6+dNRiEu3pDKhLFrtGuM7uc7/V08lgyOQQ+d2tKXWkB
-vtWq1tKaRRI5GLDrac/CxdiKqP4CQWswKCUN4a/vMNOBIOu70ShQtxXU5IM6KRao
-CGU9OTDUP6YL7oz5Gd9AASkBuLJCaMZZD/Cqn8eg/M/36VXt3YcuqHTu1pVU+2CI
-g5xUD49iWVQ5QeR7TntGpWjaYAUQn4czNOfz3LfBN1ugJGQzNtQxnrmrjs0fulkH
-dc36rxWAS/jy1ektuvNmgn7Z+6BdHrb0I1X84VhAj5/M5tGH6ju4vRHCJ/eH21aN
-CaH1qBpyxkJS5u+7nZAu9DgqXPeQm/A1/cwe0S1Q1TNyLzVF6qDTx4aYqvGg9e+X
-HsPwnO0SnnmFVOKttjM=
-=l+mq
+iQJLBAEBCgA1FiEEb1PrEUNBgE/vrZE1tG5r/YD8VEIFAmstgZ8XHGphbWVza3V5
+dDY1NUBnbWFpbC5jb20ACgkQtG5r/YD8VELZUg//Xxtd4+9g+qth6BS5kW2N1xUk
+Rz06xMOKYYwNCJSDlYn4pEOMfqIhPQi2mQZ2ZVox83Ys/HKSjIfPlTS4Q5mkgaTU
+fKMKsPxEffjtO9DJkSR1Kc0/fgtia93trTRki9Uu2V9QOB12vUh7CHPrcC4y8Rb9
+Oa1ULHqrVW9QhV/ryZm19RX2pI7MMYjK8O9STWT/BA+74M0nrNqCZBGikLQWUeCn
+M8tjr3A4XbzfQe4R4yO2CmZz8n3V1SYRNZAj2yX3jCfaSQ5SIGOsZtEBSg1NT6yX
+cSe4UBg8IsV5peFdPTVctX81AhaB0TydC1+WIA2g9BFJ3Ff/2YeI2JFOFmx8ibkb
+D0YuiXvK2j9tixPFhdr0K4goxutBI6EkMbSePNQw0Fe8KWgF8H4kgcLW64hmfwHL
+d+KcDdY1m93K9kaGjohv42bEU8aWCTMN3cgs+o3C1vf7R1J5pYpcHMtEQRVIxTPZ
+qaOJ8h7Xl1E35zKz8yeC9S07mV3xftKAtNhiSUd2xSo6Q5iD/KACjrJOCJ4JhaZC
+4UMTbZAIv1HolRi23AOeI3pHYOqEUkK0XbZaoEb9ky6KEUQLeRBA6B2iBIiOym7Z
+2m1r/s96Bq4SrvXOCJ/4ReG9VqqCu9ChVYeVneafqf2QAuZwsEL0g9CED6OO+9ej
+dIruAIK65UZ97nBzUrU=
+=GQYg
 -----END PGP SIGNATURE-----

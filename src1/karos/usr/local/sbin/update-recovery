@@ -1,5 +1,5 @@
 #!/bin/bash
-set -e
+set -euo pipefail
 
 # 1. Ensure script is run as root
 if [ "$EUID" -ne 0 ]; then
@@ -21,7 +21,7 @@ if ! mountpoint -q /recovery; then
 fi
 
 # 4. Handle input (local ISO file or remote URL)
-SOURCE="$1"
+SOURCE="${1:-}"
 if [ -z "$SOURCE" ]; then
     echo "Usage: sudo update-recovery <path-to-new.iso | https://url-to-new.iso>"
     exit 1
@@ -32,9 +32,10 @@ ISO_MNT="$WORK_DIR/iso"
 mkdir -p "$ISO_MNT"
 
 cleanup() {
-    umount -lf "$ISO_MNT" 2>/dev/null || true
-    rm -rf "$WORK_DIR"
-    rm -rf /recovery/live.new
+    if mountpoint -q "$ISO_MNT"; then
+        umount -lf "$ISO_MNT" 2>/dev/null || true
+    fi
+    rm -rf "$WORK_DIR" /recovery/live.new
 }
 trap cleanup EXIT
 
@@ -62,7 +63,6 @@ fi
 # 6. Check available space on /recovery
 REQUIRED_KB=$(du -sk "$ISO_MNT/live" | awk '{print $1}')
 AVAIL_KB=$(df -k --output=avail /recovery | tail -n1)
-# Require space for new copy + ~100MB safety margin (removes old copy first if tight)
 if [ "$AVAIL_KB" -lt $((REQUIRED_KB + 102400)) ]; then
     echo "Notice: Limited space on /recovery; clearing old recovery files before copying..."
     rm -rf /recovery/live
@@ -80,8 +80,8 @@ mv /recovery/live.new /recovery/live
 # 8. Update GRUB entry with new kernel/initrd filenames
 REC_DEV=$(findmnt -n -o SOURCE /recovery)
 REC_UUID=$(blkid -s UUID -o value "$REC_DEV")
-VMLINUZ=$(basename $(ls /recovery/live/vmlinuz* | head -n1))
-INITRD=$(basename $(ls /recovery/live/initrd* | head -n1))
+VMLINUZ=$(basename "$(ls /recovery/live/vmlinuz* | head -n1)")
+INITRD=$(basename "$(ls /recovery/live/initrd* | head -n1)")
 
 cat <<EOF > /etc/grub.d/40_recovery
 #!/bin/sh

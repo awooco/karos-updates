@@ -1,0 +1,72 @@
+#!/bin/bash
+set -u
+
+cleanup_chroot() {
+    local efi_part="${1:-}"
+    for dir in /run /sys /proc /dev/pts /dev; do
+        mountpoint -q "/mnt$dir" && sudo umount -lf "/mnt$dir" || true
+    done
+    if [ -n "$efi_part" ] && mountpoint -q /mnt/boot/efi; then
+        sudo umount -lf /mnt/boot/efi || true
+    fi
+    if mountpoint -q /mnt; then
+        sudo umount -lf /mnt || true
+    fi
+}
+
+while true; do
+    CHOICE=$(whiptail --title "System Recovery Assistant" \
+        --menu "Choose a recovery task (Close to use desktop normally):" 16 65 5 \
+        "1" "Reinstall OS (Launch Calamares)" \
+        "2" "Repair Bootloader / Chroot into Installed System" \
+        "3" "Manage Disk Partitions (GParted)" \
+        "4" "Open Terminal" \
+        "5" "Exit to Desktop" 3>&1 1>&2 2>&3) || CHOICE="5"
+
+    case "$CHOICE" in
+        1)
+            sudo calamares &
+            exit 0
+            ;;
+        2)
+            clear
+            lsblk -o NAME,SIZE,FSTYPE,LABEL,MOUNTPOINT
+            echo ""
+            read -r -p "Enter your installed ROOT partition (e.g., /dev/mmcblk0p4 or /dev/sda3): " ROOT_PART
+            read -r -p "Enter your EFI partition (e.g., /dev/mmcblk0p2 or leave blank if BIOS): " EFI_PART
+
+            if [ -z "$ROOT_PART" ] || [ ! -b "$ROOT_PART" ]; then
+                echo "Invalid ROOT partition."
+                read -r -p "Press Enter to return to menu..."
+                continue
+            fi
+
+            trap 'cleanup_chroot "$EFI_PART"' RETURN
+            sudo mount "$ROOT_PART" /mnt
+            if [ -n "$EFI_PART" ]; then
+                sudo mkdir -p /mnt/boot/efi
+                sudo mount "$EFI_PART" /mnt/boot/efi
+            fi
+            for dir in /dev /dev/pts /proc /sys /run; do
+                sudo mount --bind "$dir" "/mnt$dir"
+            done
+
+            echo "Entering chroot. Run 'update-grub' or 'grub-install', then type 'exit' when done."
+            sudo chroot /mnt /bin/bash || true
+
+            cleanup_chroot "$EFI_PART"
+            trap - RETURN
+            read -r -p "Done! Press Enter to return to menu..."
+            ;;
+        3)
+            sudo gparted &
+            ;;
+        4)
+            foot & # Replace 'foot' with your labwc terminal if different
+            exit 0
+            ;;
+        *)
+            exit 0
+            ;;
+    esac
+done

@@ -1,9 +1,0 @@
-apt-ftparchive \
-  -o APT::FTPArchive::Release::Origin="Karos" \
-  -o APT::FTPArchive::Release::Label="Karos" \
-  -o APT::FTPArchive::Release::Suite="sottish-foldy" \
-  -o APT::FTPArchive::Release::Codename="sottish-foldy" \
-  -o APT::FTPArchive::Release::Description="Karos Sottish Foldy" \
-  -o APT::FTPArchive::Release::Architectures="amd64" \
-  -o APT::FTPArchive::Release::Components="main" \
-  release dists/sottish-foldy > dists/sottish-foldy/Release
