@@ -21,17 +21,12 @@ jobs:
       - name: Import GPG key
         env:
           GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
-          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
         run: |
-          mkdir -p ~/.gnupg
-          chmod 700 ~/.gnupg
-          echo "allow-loopback-pinentry" > ~/.gnupg/gpg-agent.conf
           printf '%s\n' "$GPG_PRIVATE_KEY" | gpg --batch --import
 
       - name: Generate APT repository structure
         env:
           GPG_KEY_ID: ${{ secrets.GPG_KEY_ID }}
-          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
         run: |
           mkdir -p public/dists/stable/main/binary-amd64
           mkdir -p public/pool/main
@@ -61,11 +56,8 @@ jobs:
               -o APT::FTPArchive::Release::Components="main" \
               release . > Release
 
-            gpg --batch --yes --pinentry-mode loopback --passphrase "$GPG_PASSPHRASE" \
-              -u "$GPG_KEY_ID" --detach-sign -o Release.gpg Release
-
-            gpg --batch --yes --pinentry-mode loopback --passphrase "$GPG_PASSPHRASE" \
-              -u "$GPG_KEY_ID" --clearsign -o InRelease Release
+            gpg --batch --yes -u "$GPG_KEY_ID" --detach-sign -o Release.gpg Release
+            gpg --batch --yes -u "$GPG_KEY_ID" --clearsign -o InRelease Release
           )
 
       - name: Deploy to GitHub Pages
