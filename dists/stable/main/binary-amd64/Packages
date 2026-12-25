@@ -677,6 +677,66 @@ Description: userspace virtual filesystem - fuse server
  This package contains the gvfs-fuse server that exports gvfs mounts to
  all applications using FUSE.
 
+Package: inotify-tools
+Source: inotify-tools (4.23.9.0-2)
+Version: 4.23.9.0-2+b1
+Architecture: amd64
+Maintainer: Joao Eriberto Mota Filho <eriberto@debian.org>
+Installed-Size: 161
+Depends: libc6 (>= 2.38), libinotifytools0 (>= 4.23.8.0)
+Filename: pool/main/inotify-tools_4.23.9.0-2+b1_amd64.deb
+Size: 33588
+MD5sum: c0c3063bb51d0cd6b02e8a30aaab1ccf
+SHA1: 5e86e531f91d7a6e91e9b75bb5e96b803e095559
+SHA256: 37c70606e1ac7a7d6d1ba3b13ae7e91a8c776e7cf8f2a960fc7da97950dfbf7b
+Section: misc
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/rvoicilas/inotify-tools/wiki/
+Description: command-line programs providing a simple interface to inotify
+ inotify (inode notify) is a Linux kernel subsystem that monitors events in
+ filesystems and reports those events to applications in real time via API.
+ .
+ inotify can be used to monitor individual files or directories. When a
+ directory is monitored, inotify will return events for the directory itself
+ and for files inside the directory.
+ .
+ inotify-tools is a set of command-line programs for Linux providing a simple
+ interface to inotify. These programs can be used to monitor and act upon
+ filesystem events. inotify-tools consists of four utilities: inotifywait,
+ inotifywatch, fsnotifywait and fsnotifywatch.
+ .
+ inotifywait efficiently waits for changes to files, making it appropriate
+ for use in shell scripts.
+ .
+ inotifywatch collects filesystem usage statistics and outputs counts of each
+ inotify event.
+ .
+ fsnotifywait and fsnotifywatch are similar to inotifywait and inotifywatch,
+ but they are using Linux's fanotify(7) interface by default. The fanotify API
+ also provides notification and interception of filesystem events. Additional
+ capabilities compared to the inotify(7) API include the ability to monitor
+ all of the objects in a mounted filesystem, the ability to make access
+ permission decisions, and the possibility to read or modify files before
+ access by other applications.
+ .
+ inotify-tools is also useful for security activities in firewall systems or
+ to detect changes and injections of new files in webservers by intruders.
+
+Package: karos-system
+Version: 1.2
+Architecture: all
+Maintainer: KarOS Team <jameskuyt655@gmail.com>
+Depends: grub2-common
+Filename: pool/main/karos-config_1.2_all.deb
+Size: 34425156
+MD5sum: 5221288013ecd462ce76518e2863c370
+SHA1: 7c678e992fd5a40ee2e1aabb68bb4a288ee27c9d
+SHA256: e63ae42b4545263f08b766e521308b8d3a932419c8e5454177ca0dc0cc10927c
+Section: misc
+Priority: optional
+Description: the grub and packages for karos
+
 Package: karos-system
 Version: 1.2
 Architecture: all
@@ -1819,6 +1879,43 @@ Description: Highly customizable Wayland bar for Sway and Wlroots based composit
  compositors. It features applets displaying information about Sway
  (Workspaces, Binding mode, Focused window name), Local time, Battery,
  Network, Pulseaudio, Memory, Cpu load average and custom scripts
+
+Package: wget
+Version: 1.25.0-2
+Architecture: amd64
+Maintainer: Noël Köthe <noel@debian.org>
+Installed-Size: 3784
+Depends: libc6 (>= 2.38), libgnutls30t64 (>= 3.8.1), libidn2-0 (>= 0.6), libnettle8t64, libpcre2-8-0 (>= 10.22), libpsl5t64 (>= 0.16.0), libuuid1 (>= 2.16), zlib1g (>= 1:1.1.4)
+Recommends: ca-certificates
+Conflicts: wget-ssl
+Filename: pool/main/wget_1.25.0-2_amd64.deb
+Size: 984500
+MD5sum: cc6c90bff89868a9dec2ec13cf86943c
+SHA1: 3d0fb7c6536d3ba7860f0ab80b261107795ed9e4
+SHA256: 5649cad63c781b2dcf5a7b87d70b3bf789291cd0d6bcabc4d521211f94980683
+Section: web
+Priority: standard
+Multi-Arch: foreign
+Homepage: https://www.gnu.org/software/wget/
+Description: retrieves files from the web
+ Wget is a network utility to retrieve files from the web
+ using HTTP(S) and FTP, the two most widely used internet
+ protocols. It works non-interactively, so it will work in
+ the background, after having logged off. The program supports
+ recursive retrieval of web-authoring pages as well as FTP
+ sites -- you can use Wget to make mirrors of archives and
+ home pages or to travel the web like a WWW robot.
+ .
+ Wget works particularly well with slow or unstable connections
+ by continuing to retrieve a document until the document is fully
+ downloaded. Re-getting files from where it left off works on
+ servers (both HTTP and FTP) that support it. Both HTTP and FTP
+ retrievals can be time stamped, so Wget can see if the remote
+ file has changed since the last retrieval and automatically
+ retrieve the new version if it has.
+ .
+ Wget supports proxy servers; this can lighten the network load,
+ speed up retrieval, and provide access behind firewalls.
 
 Package: wireplumber
 Version: 0.5.8-2
