@@ -724,29 +724,15 @@ Description: command-line programs providing a simple interface to inotify
  to detect changes and injections of new files in webservers by intruders.
 
 Package: karos-system
-Version: 1.2
+Version: 1.3
 Architecture: all
 Maintainer: KarOS Team <jameskuyt655@gmail.com>
 Depends: grub2-common
-Filename: pool/main/karos-config_1.2_all.deb
-Size: 34425156
-MD5sum: 5221288013ecd462ce76518e2863c370
-SHA1: 7c678e992fd5a40ee2e1aabb68bb4a288ee27c9d
-SHA256: e63ae42b4545263f08b766e521308b8d3a932419c8e5454177ca0dc0cc10927c
-Section: misc
-Priority: optional
-Description: the grub and packages for karos
-
-Package: karos-system
-Version: 1.2
-Architecture: all
-Maintainer: KarOS Team <jameskuyt655@gmail.com>
-Depends: grub2-common
-Filename: pool/main/karos-config_1.1.1_all.deb
-Size: 34191296
-MD5sum: c6f60293d3f03354326c5cc3fab510aa
-SHA1: 92a1af7c351eb11bc3e476df86043fbca14740ec
-SHA256: dc010a3f3b92c5400fd235f7362a0e909ba4d1499eda3f98dfb969adbca6c92b
+Filename: pool/main/karos-config.deb
+Size: 34423876
+MD5sum: 0ffc100b683b55a37751c299620d968f
+SHA1: 5cd65960e1ba6f8a9b5c22b8971ff6879452172c
+SHA256: 05ee6795033182fd9209aa8e90e8ed6bccc9a9f3aa4fae2e2e5c8500f009137c
 Section: misc
 Priority: optional
 Description: the grub and packages for karos
