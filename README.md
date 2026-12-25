@@ -7,7 +7,7 @@
 * somethings may require an reinstall like adding recovery mode since that needs to be via usb. or maybe you allready added recovery mode and apt repo changed so just recovery mode after running the ```sudo /usr/local/sbin/update-recovery``` command since most things need an reinstall like also apt configs that can't be configured easy requiring redownloading iso
 
 
-# commands to build the apt repo (mostly so i don't forget the commands)
+# commands to build the github apt repo (mostly so i don't forget the commands)
 ## 1. Build os packages
 ```bash
 mkdir -p pool/main
@@ -21,3 +21,13 @@ gzip -k -f Packages
 apt-ftparchive release . > Release
 gpg --default-key "replace-this-with-private-key" --clearsign -o InRelease Release
 ```
+
+# make sure you installed ```reprepro``` before installing using ```sudo apt install reprepro```
+# actually server apt repo using reprepro
+reprepro includedeb sottish-foldy debtmp/*.deb
+
+clean up old deb files from debtmp after importing
+rm -f debtmp/*.deb
+
+sync dists, pool, and public key to turnkey server
+rsync -avz --delete dists pool karos.gpg root@https://tklapp.com:/path/to/media/apt/

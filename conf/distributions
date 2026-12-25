@@ -1,0 +1,7 @@
+Origin: Karos
+Label: Karos
+Codename: sottish-foldy
+Architectures: amd64
+Components: main
+Description: Karos APT Repository
+SignWith: james

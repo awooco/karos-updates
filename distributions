@@ -1,7 +1,0 @@
-Origin: karos
-Label: karos
-Codename: forky
-Architectures: amd64
-Components: main
-Description: karos APT Repository for Debian 14
-SignWith: james
