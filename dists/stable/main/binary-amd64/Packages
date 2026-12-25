@@ -1,13 +1,13 @@
 Package: karos-system
-Version: 1.2.2
+Version: 1.2.3
 Architecture: all
 Maintainer: KarOS Team <jameskuyt655@gmail.com>
 Depends: grub2-common
 Filename: pool/main/karos-system.deb
-Size: 34423908
-MD5sum: 039b98c408fababfa5903200c764bf2c
-SHA1: 57e75065a6f72c6678a4337cb17b4a3d7819fa46
-SHA256: 4d1bd7561682cdc89299ce046631e817f9423b0fcf53cc5184b5f3455eae89e7
+Size: 34424124
+MD5sum: 8b14126df564ecac9495bd917d1bbf5d
+SHA1: 4a527e902957674285beac889d11977ef393f77e
+SHA256: 518dd78770722d09c00570b9bb18f7efc8ec2422a32c73df0fd62ebf5bbcadcb
 Section: misc
 Priority: optional
 Description: karos system packages, includes apt update, app updates, and system.
