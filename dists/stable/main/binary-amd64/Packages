@@ -1,0 +1,33 @@
+Package: karos-system
+Version: 1.2.2
+Architecture: all
+Maintainer: KarOS Team <jameskuyt655@gmail.com>
+Depends: grub2-common
+Filename: pool/main/karos-system.deb
+Size: 34423908
+MD5sum: 039b98c408fababfa5903200c764bf2c
+SHA1: 57e75065a6f72c6678a4337cb17b4a3d7819fa46
+SHA256: 4d1bd7561682cdc89299ce046631e817f9423b0fcf53cc5184b5f3455eae89e7
+Section: misc
+Priority: optional
+Description: karos system packages, includes apt update, app updates, and system.
+
+Package: localsend
+Version: 1.19.1+66
+Architecture: amd64
+Essential: no
+Maintainer: Tienisto <dev.tien.donam@gmail.com>
+Installed-Size: 30600
+Pre-Depends: libc6 (>= 2.34)
+Depends: libayatana-appindicator3-1, libayatana-ido3-0.4-0, libegl1, libgles2, xdg-user-dirs
+Filename: pool/main/localsend.deb
+Size: 24667436
+MD5sum: 0f19b038f0def6d6517ad265758e121c
+SHA1: 7f0955706253e1d2b5b61683a885188a096a213e
+SHA256: 18b5973b332144b75470f1a28d51321da33ba698e286211226fe5278a0181ef8
+Section: x11
+Priority: optional
+Homepage: https://localsend.org/
+Description: An open source cross-platform alternative to AirDrop
+Uploaders: TheGB0077 <gb.lima.dev@gmail.com>
+
