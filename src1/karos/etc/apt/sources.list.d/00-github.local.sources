@@ -1,5 +1,5 @@
 Types: deb
 URIs: https://awooco.github.io/karos-updates/
-Suites: sottish-foldy
+Suites: stable
 Components: main
 Signed-By: /usr/share/keyrings/karos-updates.gpg
