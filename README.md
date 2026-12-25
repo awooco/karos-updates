@@ -11,7 +11,7 @@
 ## 1. Build os packages
 ```bash
 mkdir -p pool/main
-dpkg-deb --build --root-owner-group src1/karos pool/main/karos-system.deb
+dpkg-deb --build --root-owner-group src1/karos debtmp/karos-system.deb
 ```
 
 ## packages.gz file build
@@ -28,6 +28,3 @@ reprepro includedeb sottish-foldy debtmp/*.deb
 
 clean up old deb files from debtmp after importing
 rm -f debtmp/*.deb
-
-sync dists, pool, and public key to turnkey server
-rsync -avz --delete dists pool karos.gpg root@https://tklapp.com:/path/to/media/apt/
