@@ -1,0 +1,5 @@
+Types: deb
+URIs: http://karos-isos.tklapp.com:8080/media/apt
+Suites: forky
+Components: main
+Signed-By: /usr/share/keyrings/homelab.gpg

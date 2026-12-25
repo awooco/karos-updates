@@ -11,7 +11,7 @@
 ## 1. Build os packages
 ```bash
 mkdir -p pool/main
-dpkg-deb --build --root-owner-group src1/karos pool/main/karos-config.deb
+dpkg-deb --build --root-owner-group src1/karos pool/main/karos-system.deb
 ```
 
 ## 2. Download `.deb` packages from `packages.txt` ONLY USE IT INCASE DEBIAN APT DOES NOT INCLUDE IT IT WILL MAKE CONFLICTS!!!
