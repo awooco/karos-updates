@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Wallpaper Switcher
+Exec=$HOME/.local/bin/wall-pick
+Icon=preferences-desktop-wallpaper
+Categories=Settings;
+EOF
+SETUP

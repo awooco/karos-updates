@@ -1,0 +1,7 @@
+{
+  "layer": "top",
+  "position": "top",
+  "modules-right": ["tray", "battery", "clock"],
+  "tray": { "spacing": 8 },
+  "clock": { "format": "{:%Y-%m-%d %I:%M %p}" }
+}

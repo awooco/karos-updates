@@ -1,0 +1,47 @@
+# Material you
+window.active.border.color: {{colors.primary.default.hex}}
+window.inactive.border.color: {{colors.background.default.hex}}
+window.active.title.bg.color: {{colors.primary_container.default.hex}}
+window.active.label.text.color: {{colors.on_primary_container.default.hex}}
+window.inactive.label.text.color: {{colors.on_secondary_container.default.hex}}
+window.inactive.title.bg.color: {{colors.secondary_container.default.hex}}
+window.inactive.button.unpressed.image.color: {{colors.on_secondary_container.default.hex}}
+window.active.button.unpressed.image.color: {{colors.on_primary_container.default.hex}}
+window.button.hover.bg.color: {{colors.background.default.hex_alpha|set_alpha: 0.2}}
+menu.items.bg.color: {{colors.secondary_container.default.hex}}
+menu.items.text.color: {{colors.on_secondary_container.default.hex}}
+menu.items.active.bg.color: {{colors.primary_container.default.hex}}
+menu.items.active.text.color: {{colors.on_primary_container.default.hex}}
+menu.separator.color: {{colors.tertiary_container.default.hex}}
+menu.title.bg.color: {{colors.on_tertiary_container.default.hex}}
+osd.bg.color: {{colors.secondary_container.default.hex}}
+osd.label.text.color: {{colors.on_secondary_container.default.hex}}
+snapping.overlay.edge.bg.color: {{colors.primary_container.default.hex_alpha|set_alpha: 0.5}}
+
+# Borders
+window.handle.width: 0
+window.client.padding.width: 0
+border.width: 0
+
+# Title
+padding.width: 10
+padding.height: 8
+window.*.title.bg: Solid Flat
+window.*.*.bg: Parentrelative
+window.label.text.justify: center
+
+# Menu
+menu.border.width: 6
+menu.separator.width: 2
+menu.separator.padding.width: 10
+menu.separator.padding.height: 2
+menu.overlap.x: -8
+menu.*.bg: flat solid
+menu.title.text.justify: center
+
+# OSD
+osd.border.width: 1
+osd.bg: flat solid
+osd.label.bg: flat solid
+osd.hilight.bg: flat solid
+

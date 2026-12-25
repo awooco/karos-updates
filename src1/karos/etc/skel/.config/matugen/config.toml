@@ -1,25 +1,43 @@
 [config]
-# Disable built-in wallpaper setting because labwc/autostart runs swaybg directly
-[config.wallpaper]
-set = false
+wallpaper = { command = "swaybg", arguments = ["-i", "", "-m", "fill"], set = false }
 
-# 1. Waybar colors (import this in ~/.config/waybar/style.css via: @import "colors.css";)
-[templates.waybar]
-input_path = '~/.config/matugen/templates/waybar.css'
-output_path = '~/.config/waybar/colors.css'
-post_hook = 'pkill -SIGUSR2 waybar'
-
-# 2. labwc window borders and titlebars
+# --- Window Manager (Labwc) ---
 [templates.labwc]
-input_path = '~/.config/matugen/templates/labwc-themerc'
-output_path = '~/.config/labwc/themerc-override'
-post_hook = 'labwc --reconfigure'
+input_path = "~/.config/matugen/templates/labwc"
+output_path = "~/.config/labwc/themerc-override"
+post_hook = "labwc --reconfigure || true"
 
-# 3. GTK 3 & GTK 4 apps (works best with the adw-gtk3 package installed)
+# --- Bar (Waybar) ---
+[templates.waybar]
+input_path = "~/.config/matugen/templates/waybar.css"
+output_path = "~/.config/waybar/colors.css"
+post_hook = "pkill -SIGUSR2 waybar || true"
+
+# --- Launcher (Wofi) ---
+[templates.wofi]
+input_path = "~/.config/matugen/templates/wofi.css"
+output_path = "~/.config/wofi/colors.css"
+
+# --- Terminal (Alacritty) ---
+[templates.alacritty]
+input_path = "~/.config/matugen/templates/alacritty.toml"
+output_path = "~/.config/alacritty/colors.toml"
+
+# --- GTK 3 & 4 (Thunar, Pavucontrol, Tauri apps, Taskmanager) ---
 [templates.gtk3]
-input_path = '~/.config/matugen/templates/gtk.css'
-output_path = '~/.config/gtk-3.0/gtk.css'
+input_path = "~/.config/matugen/templates/gtk-colors.css"
+output_path = "~/.config/gtk-3.0/colors.css"
+post_hook = 'gsettings set org.gnome.desktop.interface gtk-theme ""; gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-{{mode}} || true'
 
 [templates.gtk4]
-input_path = '~/.config/matugen/templates/gtk.css'
-output_path = '~/.config/gtk-4.0/gtk.css'
+input_path = "~/.config/matugen/templates/gtk-colors.css"
+output_path = "~/.config/gtk-4.0/colors.css"
+
+# --- Qt6 (Plasma Discover, Calamares, qt6ct) ---
+[templates.kvantum_kvconfig]
+input_path = "~/.config/matugen/templates/kvantum-colors.kvconfig"
+output_path = "~/.config/Kvantum/matugen/matugen.kvconfig"
+
+[templates.kvantum_svg]
+input_path = "~/.config/matugen/templates/kvantum-colors.svg"
+output_path = "~/.config/Kvantum/matugen/matugen.svg"

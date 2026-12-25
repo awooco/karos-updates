@@ -1,18 +1,46 @@
 #!/bin/sh
-echo "keeping this script incase the post install feature gives up because no internet"
-if ! ping -c 1 -W 3 dl.flathub.org >/dev/null 2>&1; then
-    echo "No internet connection detected. Please connect to the internet first, then rerun this script."
+set -u
+
+echo "Running post-install Flatpak fallback script..."
+
+if ! command -v flatpak >/dev/null 2>&1; then
+    echo "Error: flatpak is not installed on this system."
     exit 1
 fi
 
+# Check reachability to Flathub over HTTPS instead of ICMP ping
+if command -v curl >/dev/null 2>&1; then
+    if ! curl -fsSL --max-time 5 https://dl.flathub.org/repo/flathub.flatpakrepo >/dev/null; then
+        echo "No internet or Flathub access detected. Connect to the internet and rerun this script."
+        exit 1
+    fi
+elif command -v wget >/dev/null 2>&1; then
+    if ! wget -q --spider --timeout=5 https://dl.flathub.org/repo/flathub.flatpakrepo; then
+        echo "No internet or Flathub access detected. Connect to the internet and rerun this script."
+        exit 1
+    fi
+else
+    if ! ping -c 1 -W 3 dl.flathub.org >/dev/null 2>&1; then
+        echo "No internet connection detected. Connect to the internet and rerun this script."
+        exit 1
+    fi
+fi
+
 sleep 2
-flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user -y flathub \
+
+flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo || {
+    echo "Failed to add or verify the Flathub remote."
+    exit 1
+}
+
+if ! flatpak install --user -y --noninteractive flathub \
     com.github.tchx84.Flatseal \
     org.mozilla.firefox \
     org.kde.kate \
-    org.libreoffice.LibreOffice \
-    io.github.ungoogled_software.ungoogled_chromium
+    org.libreoffice.LibreOffice; then
+    echo "One or more Flatpak installations failed. Check the output above and rerun."
+    exit 1
+fi
 
-echo "Installation of apps done, please reboot manually."
+echo "Installation of apps done. Please reboot manually."
 sleep 2

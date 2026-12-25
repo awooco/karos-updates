@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+export PATH="$PATH:$HOME/.cargo/bin:$HOME/.local/bin:/usr/local/bin"
+dir="$HOME/Pictures/wallpapers"
+last="$HOME/.cache/wall-current"
+shopt -s nocasematch
+apply() {
+  [[ $1 =~ \.(jpg|jpeg|png|webp)$ ]] || return 0
+  ln -sfn "$1" "$last"
+  pkill -x swaybg
+  swaybg -i "$1" -m fill &
+  matugen image "$1" -m dark --source-color-index 0
+  thunar -q
+}
+[ -e "$last" ] && apply "$(readlink -f "$last")"
+inotifywait -m -q -e close_write -e moved_to --format '%w%f' "$dir" |
+while IFS= read -r f; do apply "$f"; done

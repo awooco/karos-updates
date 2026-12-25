@@ -1,3 +1,4 @@
+cat > config/includes.chroot/etc/skel/.config/labwc/autostart <<'EOF'
 #!/bin/sh
 
 # 1. Export Wayland environment to D-Bus/systemd so portals & Discover work
@@ -20,3 +21,6 @@ swaybg -i "$WALLPAPER" -m fill >/dev/null 2>&1 &
 if grep -q "live-media-path=/live" /proc/cmdline; then
     alacritty -e /usr/local/bin/recovery-assistant &
 fi
+# wallpaper watcher (sob)
+/usr/local/bin/wall-watch >/dev/null 2>&1 &
+EOF

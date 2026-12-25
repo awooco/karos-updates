@@ -1,0 +1,60 @@
+@import "colors.css";
+
+* {
+    font-family: "Font Awesome 6 Free", "Adwaita Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    background-color: @surface;
+    color: @on_surface;
+    border-bottom: 1px solid @outline_variant;
+}
+
+/* Pill styling for your right-side modules */
+#tray,
+#battery,
+#clock {
+    background-color: @surface_container;
+    color: @on_surface;
+    padding: 4px 12px;
+    margin: 4px 4px;
+    border-radius: 999px;
+}
+
+/* Highlight the clock with Matugen primary colors */
+#clock {
+    background-color: @primary_container;
+    color: @on_primary_container;
+    margin-right: 8px;
+}
+
+/* Battery status states */
+#battery.charging,
+#battery.plugged {
+    background-color: @tertiary_container;
+    color: @on_tertiary_container;
+}
+
+#battery.warning:not(.charging) {
+    background-color: @secondary_container;
+    color: @on_secondary_container;
+}
+
+#battery.critical:not(.charging) {
+    background-color: @error_container;
+    color: @on_error_container;
+}
+
+/* System tray spacing & icons */
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background-color: @error;
+}

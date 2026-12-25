@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+dir="$HOME/Pictures/wallpapers"
+sel=$(find "$dir" /usr/share/backgrounds -maxdepth 3 \( -type f -o -type l \) \
+  \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' -o -iname '*.webp' \) 2>/dev/null |
+  sed 's/.*/img:&:text:&/' |
+  wofi --dmenu --allow-images -Dimage_size=120 --width 700 --height 500 -p Wallpaper)
+f=${sel##*:text:}
+[ -f "$f" ] || exit 0
+if [[ $f == "$dir"/* ]]; then touch "$f"; else cp "$f" "$dir/"; fi
