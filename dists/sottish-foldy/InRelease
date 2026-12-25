@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Karos
+Label: Karos
+Codename: sottish-foldy
+Date: Fri, 25 Dec 2026 16:46:35 UTC
+Architectures: amd64
+Components: main
+Description: Karos APT Repository
+MD5Sum:
+ 9b05ddefabb4eee8807a99ae34343744 1158 main/binary-amd64/Packages
+ 2bfb761155705a2fd76e400090def993 702 main/binary-amd64/Packages.gz
+ e2a9751edd40556bb7033cbea668f713 97 main/binary-amd64/Release
+SHA1:
+ ba9d0ded0978c7ecd4423f3e32000d1ec76e3f25 1158 main/binary-amd64/Packages
+ 8d5c4aa9f0f570a3e9df8d3816610064dd1ec132 702 main/binary-amd64/Packages.gz
+ a21d8db87ea350f4915a5895b64949b64cd5a08d 97 main/binary-amd64/Release
+SHA256:
+ 5569709181fc85b163a7a179c705c53c9138965ec139682ad7a948d96f899bb4 1158 main/binary-amd64/Packages
+ 461686ed1869a633bc96ea1d05f4c1bb4fa3b5315180323462c6ceb9de859af0 702 main/binary-amd64/Packages.gz
+ 919638cff139ab20b3ceded386c7e0fcb12eff53e9d6f7b7865ce7ea757b248e 97 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEb1PrEUNBgE/vrZE1tG5r/YD8VEIFAmsunesACgkQtG5r/YD8
+VELGFA/+KVSkXTqI9EpWfZRcuw29JFUWdi1L6uGPGCmChwf8YkLQX+Y22Hql7IE5
+91qAZ4R62NpmSJ26rN2rNF6s9pUbrza8r2su9qg2Dvyw5Z4nch5wtq/lozBz7RDZ
+uAVTcw3Am+373c/BG3Po/RXECmUCIX/nGEf838yBP33xsv8p36HzRl2InLiuHXrj
+5lNW8XDb62uaBLKLBmo72OI5lNox6Ubt4S9I4QutrahYVvyc3PiHeV4Lm0EXVKqr
+Tom3ST7b+6D3DXFGh5z3cGT423VBJ3xkB31XjGhEqzXxp3e9yw2p7vybQNz53Qc3
+zAo1boyQkzqrHoEoBXrWC12qmseVMhxQFQYt3xky6eWsRyCwRsE+8eRAG+PhlNG9
+jhWOTSFj2w60sTo5MXlTHDcv07pIfx/wMuokPxBN+Qqq5H2HAfpqUCuSGNbcE2C4
+RUQ6vzHr1L75PbcdzrkeNXN7B4fuYzaOTDjfF8jU2Um5mJNCIB0gmnuJnjr/axfm
+AmK7orG5HHmDgwEsfNmlb2MVMsUi6fq7SbX1ecNjPTvY4stLFZGzzXGWoSMPN8fC
+D0nvVI8vNwryad9quAMv5tunF7veSQ4dSKFjfGysgHcTYoMBLzTlocMUZgmRUwWk
+MTzqxsIcJ3rTMMM39N+wyYhIOtP8GltpsSznbdAFzrjfHJlAbVQ=
+=Z+Ta
+-----END PGP SIGNATURE-----

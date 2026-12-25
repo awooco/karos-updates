@@ -12,6 +12,8 @@
 ```bash
 mkdir -p pool/main
 dpkg-deb --build --root-owner-group src1/karos debtmp/karos-system.deb
+reprepro includedeb sottish-foldy debtmp/*.deb
+
 ```
 
 ## packages.gz file build
@@ -24,7 +26,3 @@ gpg --default-key "replace-this-with-private-key" --clearsign -o InRelease Relea
 
 # make sure you installed ```reprepro``` before installing using ```sudo apt install reprepro```
 # actually server apt repo using reprepro
-reprepro includedeb sottish-foldy debtmp/*.deb
-
-clean up old deb files from debtmp after importing
-rm -f debtmp/*.deb
