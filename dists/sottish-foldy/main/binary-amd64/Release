@@ -1,29 +1,29 @@
-Date: Fri, 25 Dec 2026 02:42:40 +0000
+Date: Fri, 25 Dec 2026 15:25:30 +0000
 MD5Sum:
- 7d5021abea06dbc1ff06dd960efba1a7           109437 Packages
- de5cf4a8d789028e0a49b65fe500ee8f            35316 Packages.gz
- 3a2b7c6735d2ca5bbb5eb23544a52105               38 Release
- 94442fda9805316b11405feb77ef1fec           105235 dists/sottish-foldy/main/binary-amd64/Packages
- cd14c5bb5709eac509dcf640c7346a94            33689 dists/sottish-foldy/main/binary-amd64/Packages.gz
- 9689f39519ea8cab188899c38ea7a9cb             2796 dists/sottish-foldy/main/binary-amd64/Release
+ 8fd9e2c9b521eca7f14de1d0e9689831             1109 Packages
+ 89e872395539a7e89f0e1cd0e9eb0d70              690 Packages.gz
+ 73dd2329aa45236b8068a14f71892848               38 Release
+ 7d5021abea06dbc1ff06dd960efba1a7           109437 dists/sottish-foldy/main/binary-amd64/Packages
+ de5cf4a8d789028e0a49b65fe500ee8f            35316 dists/sottish-foldy/main/binary-amd64/Packages.gz
+ d04318f3fb291439420eedd6e9c28c45             2796 dists/sottish-foldy/main/binary-amd64/Release
 SHA1:
- 7f797e81ead2162bb2eb428ffb2347fa4b81b1fb           109437 Packages
- 81bec4690f66c93b2685164776f2bd7bf0f10794            35316 Packages.gz
- ae8e7ab17d3958b30e0dd1552de5df7eae616d8f               38 Release
- 8bc3e8cf1bdc6fe33532902cfad97a843155a756           105235 dists/sottish-foldy/main/binary-amd64/Packages
- 02dbc170b162a554f99515160e6a34eed7b7f10c            33689 dists/sottish-foldy/main/binary-amd64/Packages.gz
- 6df7d0578a590021bd9439774f9513533d21c832             2796 dists/sottish-foldy/main/binary-amd64/Release
+ 6ba12d3d80a9ff0a305d361f8267bc1491dd461a             1109 Packages
+ 8de3edd963b582f069de338067cb52b7b9fc89df              690 Packages.gz
+ 847f71ccdb9b63b886f8646009ec48389ec473ce               38 Release
+ 7f797e81ead2162bb2eb428ffb2347fa4b81b1fb           109437 dists/sottish-foldy/main/binary-amd64/Packages
+ 81bec4690f66c93b2685164776f2bd7bf0f10794            35316 dists/sottish-foldy/main/binary-amd64/Packages.gz
+ 311b6233c75830f123cb9b5ed4131a0088365728             2796 dists/sottish-foldy/main/binary-amd64/Release
 SHA256:
- 937cc4af31287e20dd51da24a93e2853b36dd5caf50590700b73dfb8d5afad51           109437 Packages
- c763054880bc7516397f3d918425e7a7a94715da7fa3ee1f853ce9b3e99abdb1            35316 Packages.gz
- c4a0e25a72dc0d14ce09e781b5f46d5758c9e03fa74d2362b5bebcb7a48cc054               38 Release
- 1ab60dba52087558cf4f38b192724aa02ae12dee6cec294af7297ce59e669e6f           105235 dists/sottish-foldy/main/binary-amd64/Packages
- 7988f257b2f34d899ab66477ba88d481f4993dcca397eefb5f45c2b1471ee475            33689 dists/sottish-foldy/main/binary-amd64/Packages.gz
- 94c884416792f71813aaddea85250d84e6f929569ed9da5e6a5fc0c8e6854d9b             2796 dists/sottish-foldy/main/binary-amd64/Release
+ b59943b1d312f9f3b6347e6746231e1a9d204d178df70e289ccc97e04bfdeacf             1109 Packages
+ 457dbdc143fec59605d5dfea0c2f56d0726d6689ee76e0ebba491776b09cc07c              690 Packages.gz
+ 469cfea9ff5fabd603e3e81695f262e8ac602d8524566672298bb95e22ebf333               38 Release
+ 937cc4af31287e20dd51da24a93e2853b36dd5caf50590700b73dfb8d5afad51           109437 dists/sottish-foldy/main/binary-amd64/Packages
+ c763054880bc7516397f3d918425e7a7a94715da7fa3ee1f853ce9b3e99abdb1            35316 dists/sottish-foldy/main/binary-amd64/Packages.gz
+ 453ce1f918205f3bd3d1849e7c8b9de7da4a0fc740db1cfc6b3b590a6dac6665             2796 dists/sottish-foldy/main/binary-amd64/Release
 SHA512:
- b2ffc7de1168233a64d41dd1a19c9c74299fe386397c2d0b403c70c2635b24bfd235e7be455cfa1e74aa6fa79faa9b28ed3275a5c88f9fe6d095e7c8f40209f3           109437 Packages
- 312b925b0dae07dc19dc3fe0c5f0c086ac6ccc532cad2471a8a067e8d3b9d4321226bae039f3ab5d52ff55b03b1711720c736d02f4f78705836e6c47c27c5d5f            35316 Packages.gz
- fb645804328571f52ff8017fd6ce48dda2c3ff39fa5643a6803c00767b2d4c2891f9c37cfc4dbdbd101e0b2f10064eec49dea7f80b78505e68e333fbcb3f1c90               38 Release
- 574844b428792a766841c95964b2088e2a4ddcad849279d83e5eeb85fb81e10ff96478b7da286e49a17c4fbff24158a169693c0310b9b68affa2646b000dd02e           105235 dists/sottish-foldy/main/binary-amd64/Packages
- 06ef62ff847e765876889b9746e3c63312ae8bf590ba373c5d484444df9126993533bec90f03e34473c3756879eb63140c0f841586eb1e17d4315828427315fe            33689 dists/sottish-foldy/main/binary-amd64/Packages.gz
- accb408cf1c41dbc163487ab36e31a65736a99ec98e53d0b7e453d37caf6996aa5f2c164352ace3c539209c4776eb43dcc45f09415137480edb154cda95aa6cd             2796 dists/sottish-foldy/main/binary-amd64/Release
+ cd26103fa5fc98c5c663a3f8b74247e91b3b9ac465e69b42b48de4a70f59ee12efe931ceeedf37b052782fc7d2bbed0aa877be40262de512ad7bcdade7ff43ac             1109 Packages
+ c805bc0de297ad1b391872fa5131484bb01f58fcbe4be113fea67bfa3aad1e29eb740bd1a4bfda33077233f058ee2faa89749631ef9f061bf7f593351119689d              690 Packages.gz
+ 7dfcbf4110c4775b474da54d4a0d7d269aebe6e1807217538d08ddbd4e6c73d68934e8bea02e6abe73a302366433f27cd85e15de5de58e31a1c4a9d025e5b5b4               38 Release
+ b2ffc7de1168233a64d41dd1a19c9c74299fe386397c2d0b403c70c2635b24bfd235e7be455cfa1e74aa6fa79faa9b28ed3275a5c88f9fe6d095e7c8f40209f3           109437 dists/sottish-foldy/main/binary-amd64/Packages
+ 312b925b0dae07dc19dc3fe0c5f0c086ac6ccc532cad2471a8a067e8d3b9d4321226bae039f3ab5d52ff55b03b1711720c736d02f4f78705836e6c47c27c5d5f            35316 dists/sottish-foldy/main/binary-amd64/Packages.gz
+ f57c829a0329f70cf4bd9dfcce65472ebc58b582a2476e8d3f77b80f51a0ab8a3df74173e577748cfcc6ac8a1c15ac879c67afdc575e256d5c542b9c7420e2dd             2796 dists/sottish-foldy/main/binary-amd64/Release
