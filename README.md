@@ -11,7 +11,7 @@
 ## 1. Build os packages
 ```bash
 mkdir -p pool/main
-dpkg-deb --build --root-owner-group src1/karos pool/main/karos-config_1.2_all.deb
+dpkg-deb --build --root-owner-group src1/karos pool/main/karos-config.deb
 ```
 
 ## 2. Download `.deb` packages from `packages.txt`
