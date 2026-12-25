@@ -1,8 +1,8 @@
 Package: karos-system
 Version: 1.2.4
-Section: misc
-Priority: optional
+Section: system
+Priority: extra
 Architecture: all
 Depends: grub2-common
-Maintainer: KarOS Team <jameskuyt655@gmail.com>
-Description: karos system packages, includes apt update, app updates, and system.
+Maintainer: karos Team <jameskuyt655@gmail.com>
+Description: karos system packages, includes app updates, and system.
