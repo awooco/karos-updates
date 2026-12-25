@@ -1,5 +1,0 @@
-Types: deb
-URIs: http://karos-isos.tklapp.com:8080/media/apt
-Suites: sottish-foldy
-Components: main
-Signed-By: /usr/share/keyrings/karos-updates.gpg

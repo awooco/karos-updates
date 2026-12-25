@@ -11,9 +11,7 @@
 ## 1. Build os packages
 ```bash
 mkdir -p pool/main
-dpkg-deb --build --root-owner-group src1/karos debtmp/karos-system.deb
-reprepro includedeb sottish-foldy debtmp/*.deb
-
+dpkg-deb --build --root-owner-group src1/karos pool/main/karos-system.deb
 ```
 
 ## packages.gz file build
@@ -23,6 +21,3 @@ gzip -k -f Packages
 apt-ftparchive release . > Release
 gpg --default-key "replace-this-with-private-key" --clearsign -o InRelease Release
 ```
-
-# make sure you installed ```reprepro``` before installing using ```sudo apt install reprepro```
-# actually server apt repo using reprepro
