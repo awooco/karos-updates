@@ -1,16 +1,16 @@
 Package: karos-system
 Version: 1.2.4
 Architecture: all
-Maintainer: KarOS Team <jameskuyt655@gmail.com>
+Maintainer: karos Team <jameskuyt655@gmail.com>
 Depends: grub2-common
 Filename: pool/main/karos-system.deb
-Size: 34426172
-MD5sum: 73c954aabb665e3d1efa4d802919a340
-SHA1: 7b0ee95629654a69d8b610a6733638b824e9e0a7
-SHA256: 75065c1e819609416f8c5175d87b15a763e76e224b6b7041e620556514902792
-Section: misc
-Priority: optional
-Description: karos system packages, includes apt update, app updates, and system.
+Size: 34425024
+MD5sum: 98d40344cb46f0b537fbe4e23e5d8829
+SHA1: baefd52c00c74ba6e9a98e1a5e9396e14cdc45b5
+SHA256: 77d2de76270a91ab5845cb9290d119c17ca603707381ba97e4da3ba2ffad4362
+Section: system
+Priority: extra
+Description: karos system packages, includes app updates, and system.
 
 Package: localsend
 Version: 1.19.1+66
