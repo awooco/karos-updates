@@ -8,7 +8,7 @@ dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP
 lxpolkit >/dev/null 2>&1 &
 
 # 3. Generate color theme before launching UI components
-WALLPAPER="/usr/share/backgrounds/default.png"
+WALLPAPER="/usr/share/backgrounds/f3.png"
 matugen image "$WALLPAPER" >/dev/null 2>&1
 
 # 4. Desktop shell & tray applets

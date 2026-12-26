@@ -1,5 +1,8 @@
 [config]
-wallpaper = { command = "swaybg", arguments = ["-i", "", "-m", "fill"], set = false }
+# swaybg
+[config.wallpaper]
+command = ["swaybg", "-m", "fill", "-i"]
+set = false
 
 # --- Window Manager (Labwc) ---
 [templates.labwc]
