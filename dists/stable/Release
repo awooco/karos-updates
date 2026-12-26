@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 26 Dec 2026 01:43:15 +0000
+Date: Sat, 26 Dec 2026 02:47:19 +0000
 Label: KarOS
 Origin: KarOS
 Suite: stable
 MD5Sum:
- 9f59debadc5c0aa449892eebafbd402b              134 Release
- 7c7436e1e031fd5ea4c7f397bdec2dcd             1090 main/binary-amd64/Packages
- 6e33ad54bbd995dcb8ae6c5c11b78000              678 main/binary-amd64/Packages.gz
+ 7c576bd37561226628735b65ee2ede2c              134 Release
+ 0daea9038e1b1614c3aef1dbfd9cd689             1525 main/binary-amd64/Packages
+ 19197fd3320177d8f8143e72aae5dad1              803 main/binary-amd64/Packages.gz
 SHA1:
- 02d5b6f92cc5964f98f772fe34aa266976424a2e              134 Release
- c3b2e1597adaf220fd3f0bf11ab6665e954be5a4             1090 main/binary-amd64/Packages
- 0ed3f2502cf549448fe2dcfe36319619fa49730e              678 main/binary-amd64/Packages.gz
+ 5cb61043aaa6abdd9e3e606dca8d4f055eeef1bb              134 Release
+ 178398748adf2cfe9f0832ee9053f49c17d6f7fb             1525 main/binary-amd64/Packages
+ 9f44259f411f61bdd3a5e176cef201ec9a0c9bdb              803 main/binary-amd64/Packages.gz
 SHA256:
- bd5b54f5357f219f989951d38e3833f885e1e376d9e78f06010100ba1dc711d7              134 Release
- af69c3975ab4c61f0e85a63e8ad65ce31e6c137460a7c774a06eeabb8151967f             1090 main/binary-amd64/Packages
- c273a4dec8201643cfda6d588b50ef72c128ddb590c620fe49dc111c6deab7ce              678 main/binary-amd64/Packages.gz
+ a2160d8b0ffcdc0aabe88ab48872cb3df45b9c34f8130491af06bbd1be6e0c10              134 Release
+ 7812ebf32f5b8bd43ef062888fdf17188b8382bf35bcd257e450d31fb8a5ddc0             1525 main/binary-amd64/Packages
+ 1a7d25aee6c134885619c0c3487368a8b99fa86ab55a318cd319cb9c1b323d6b              803 main/binary-amd64/Packages.gz
 SHA512:
- 511d6aee780442bf05bfdc928150237326af96bb34b99129b15e0c07ccc170bf8d3a1d2d181910de48dd180a5a792402b82c9368466398dfb7d31fd55d9b8bd9              134 Release
- 0c299087d84b697001b47ca26619e0c732356eacc942b962eb8df5cad0d7698fa3fab48eab946c07966416306d2c71d5ab9659a5a62115398ac38a2da34ba2bc             1090 main/binary-amd64/Packages
- 599d661918ed6c8466192726837ca015d5bd48bfd0562c76f418289e429a9e1b4e4accbe40dba8b367adf76ba02e8226a249ec72f116bc027358da8a342fcb16              678 main/binary-amd64/Packages.gz
+ 422d7d892c5bc1286c5ab5e77c3f992a701b3c72feb4b22fd07280895a86e41bd8e46500668e83374151c11e1ebfc2c2e3082196debb20cf36ff7add59a38060              134 Release
+ 9741422f11d5e3f437cf2226cc8e0589f1e4dda4cc041b7f7fa4c44996e315a2bd8d1856adefe91d01d5617682f8ce1c93739541627765b8844c1efebcccbae8             1525 main/binary-amd64/Packages
+ c05b9fcdea13b7d46278cdb1e8441869a62168b5d5c701825df87db534c087e121c93ecd7f0d6bc27b3ccb240a77d342145e1f3852f10ca01d4cfe151ab9ef79              803 main/binary-amd64/Packages.gz
