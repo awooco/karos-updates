@@ -8,10 +8,16 @@
 
 
 # commands to build the github apt repo (mostly so i don't forget the commands)
-## 1. Build os packages
+## 1. Build karos-system
 ```bash
 mkdir -p pool/main
-dpkg-deb --build --root-owner-group src1/karos pool/main/karos-system.deb
+dpkg-deb --build --root-owner-group src1/karos-system pool/main/karos-system.deb
+```
+
+## 1. Build karos-apps
+```bash
+mkdir -p pool/main
+dpkg-deb --build --root-owner-group src1/karos-apps pool/main/karos-apps.deb
 ```
 
 ## packages.gz file build

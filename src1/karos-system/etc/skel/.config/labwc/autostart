@@ -1,0 +1,23 @@
+cat > config/includes.chroot/etc/skel/.config/labwc/autostart <<'EOF'
+#!/bin/sh
+
+# 1. Export Wayland environment to D-Bus/systemd so portals & Discover work
+dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=labwc
+
+# 2. Polkit authentication agent (required for plasma-discover, fwupd, and gvfs)
+lxpolkit >/dev/null 2>&1 &
+
+# 3. Desktop shell & tray applets
+WALLPAPER="/usr/share/backgrounds/f3.png"
+matugen image "$WALLPAPER" >/dev/null 2>&1
+waybar >/dev/null 2>&1 &
+swaybg -i "$WALLPAPER" -m fill >/dev/null 2>&1 &
+cbatticon &
+~/.local/bin/wall-watch >/dev/null 2>&1 &
+dicons &
+
+# Launch Recovery Assistant (if booted from the recovery partition)
+if grep -q "live-media-path=/live" /proc/cmdline; then
+    alacritty -e /usr/local/bin/recovery-assistant &
+fi
+EOF

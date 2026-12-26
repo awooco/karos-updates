@@ -1,8 +1,0 @@
-Package: karos-system
-Version: 1.3
-Section: system
-Priority: extra
-Architecture: all
-Depends: grub2-common
-Maintainer: karos Team <jameskuyt655@gmail.com>
-Description: karos system packages, includes app updates, and system.

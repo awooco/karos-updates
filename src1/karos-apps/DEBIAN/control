@@ -1,0 +1,8 @@
+Package: karos-apps
+Version: 1.3.1
+Section: system
+Priority: extra
+Architecture: all
+Depends: swaybg, labwc
+Maintainer: karos Team <jameskuyt655@gmail.com>
+Description: karos-apps includes app updates, wallpapers.
