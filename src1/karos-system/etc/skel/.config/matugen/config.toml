@@ -44,3 +44,9 @@ output_path = "~/.config/Kvantum/matugen/matugen.kvconfig"
 [templates.kvantum_svg]
 input_path = "~/.config/matugen/templates/kvantum-colors.svg"
 output_path = "~/.config/Kvantum/matugen/matugen.svg"
+
+
+[templates.swayosd]
+input_path = '~/.config/matugen/templates/swayosd.css'
+output_path = '~/.config/swayosd/style.css'
+post_hook = 'pkill -x swayosd-server; swayosd-server -s ~/.config/swayosd/style.css >/dev/null 2>&1 &'

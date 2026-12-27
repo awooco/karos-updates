@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=Karos
+Comment=Karos System Sounds
+Inherits=freedesktop
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

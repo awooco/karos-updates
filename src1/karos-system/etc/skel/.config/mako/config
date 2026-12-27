@@ -1,0 +1,2 @@
+# Play a sound for every incoming notification
+on-notify=exec canberra-gtk-play --id="message-new-instant"

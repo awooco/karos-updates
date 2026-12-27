@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+  <action>
+    <icon>utilities-terminal</icon>
+    <name>Open Terminal Here</name>
+    <submenu></submenu>
+    <unique-id>1700000000000000-1</unique-id>
+    <command>alacritty --working-directory %f</command>
+    <description>Open Alacritty in the current directory</description>
+    <range></range>
+    <patterns>*</patterns>
+    <startup-notify/>
+    <directories/>
+  </action>
+  <action>
+    <icon>application-x-ms-dos-executable</icon>
+    <name>Run with GE-Proton</name>
+    <submenu></submenu>
+    <unique-id>1700000000000000-2</unique-id>
+    <command>env GAMEID=0 PROTONPATH=/usr/share/steam/compatibilitytools.d/GE-Proton9-25 umu-run %f</command>
+    <description>Launch Windows executable via umu-launcher</description>
+    <range>*</range>
+    <patterns>*.exe;*.EXE;*.msi;*.MSI</patterns>
+    <startup-notify/>
+    <other-files/>
+  </action>
+</actions>

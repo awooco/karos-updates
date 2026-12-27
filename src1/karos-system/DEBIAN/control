@@ -1,8 +1,10 @@
 Package: karos-system
-Version: 1.3.1
-Section: system
-Priority: extra
+Version: 1.4
+Section: metapackages
+Priority: optional
 Architecture: all
 Depends: grub2-common
 Maintainer: karos Team <jameskuyt655@gmail.com>
-Description: karos system packages, includes app updates, system, wallpapers.
+Description: karos system packages
+ Metapackage for karos system components, including audio feedback,
+ Wayland desktop utilities, wallpapers, and system updates.

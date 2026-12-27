@@ -1,23 +1,32 @@
 cat > config/includes.chroot/etc/skel/.config/labwc/autostart <<'EOF'
 #!/bin/sh
 
-# 1. Export Wayland environment to D-Bus/systemd so portals & Discover work
+# 1. Export Wayland environment to D-Bus/systemd so portals, mako & Discover work
 dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=labwc
+systemctl --user --no-block start labwc-session.target
 
-# 2. Polkit authentication agent (required for plasma-discover, fwupd, and gvfs)
-lxpolkit >/dev/null 2>&1 &
-
-# 3. Desktop shell & tray applets
+# 2. Generate dynamic theme colors from wallpaper first
 WALLPAPER="/usr/share/backgrounds/f3.png"
 matugen image "$WALLPAPER" >/dev/null 2>&1
+
+# 3. Polkit authentication agent, notifications & OSD server
+lxpolkit >/dev/null 2>&1 &
+mako >/dev/null 2>&1 &
+swayosd-server -s "$HOME/.config/swayosd/style.css" >/dev/null 2>&1 &
+
+# 4. Desktop shell & tray applets
 waybar >/dev/null 2>&1 &
 swaybg -i "$WALLPAPER" -m fill >/dev/null 2>&1 &
 cbatticon &
 ~/.local/bin/wall-watch >/dev/null 2>&1 &
 dicons &
 
-# Launch Recovery Assistant (if booted from the recovery partition)
+# 5. Play startup sound asynchronously once PipeWire is ready
+( sleep 2 ; canberra-gtk-play --id="desktop-login" --description="Login Sound" ) >/dev/null 2>&1 &
+
+# 6. Launch Recovery Assistant (if booted from the recovery partition)
 if grep -q "live-media-path=/live" /proc/cmdline; then
     alacritty -e /usr/local/bin/recovery-assistant &
 fi
 EOF
+chmod +x config/includes.chroot/etc/skel/.config/labwc/autostart

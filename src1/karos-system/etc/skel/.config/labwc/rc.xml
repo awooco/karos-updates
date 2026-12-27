@@ -11,5 +11,41 @@
     <keybind key="W-e">
       <action name="Execute" command="thunar" />
     </keybind>
+    
+    <!-- Screenshots -->
+    <keybind key="Print">
+      <action name="Execute" command="sh -c 'grim && canberra-gtk-play --id=camera-shutter'" />
+    </keybind>
+    <keybind key="S-Print">
+      <action name="Execute" command="sh -c 'grim -g &quot;$(slurp)&quot; && canberra-gtk-play --id=camera-shutter'" />
+    </keybind>
+    <keybind key="C-Print">
+      <action name="Execute" command="sh -c 'grim -g &quot;$(slurp)&quot; - | wl-copy && canberra-gtk-play --id=camera-shutter'" />
+    </keybind>
+
+    <!-- Volume Control (SwayOSD + Sound Feedback) -->
+    <keybind key="XF86AudioRaiseVolume">
+      <action name="Execute" command="sh -c 'swayosd-client --output-volume +5 &amp;&amp; canberra-gtk-play --id=audio-volume-change'" />
+    </keybind>
+    <keybind key="XF86AudioLowerVolume">
+      <action name="Execute" command="sh -c 'swayosd-client --output-volume -5 &amp;&amp; canberra-gtk-play --id=audio-volume-change'" />
+    </keybind>
+    <keybind key="XF86AudioMute">
+      <action name="Execute" command="sh -c 'swayosd-client --output-volume mute-toggle &amp;&amp; canberra-gtk-play --id=audio-volume-change'" />
+    </keybind>
+    <keybind key="XF86AudioMicMute">
+      <action name="Execute" command="sh -c 'swayosd-client --input-volume mute-toggle &amp;&amp; canberra-gtk-play --id=device-added'" />
+    </keybind>
+
+    <!-- Media Playback Controls -->
+    <keybind key="XF86AudioPlay">
+      <action name="Execute" command="playerctl play-pause" />
+    </keybind>
+    <keybind key="XF86AudioNext">
+      <action name="Execute" command="playerctl next" />
+    </keybind>
+    <keybind key="XF86AudioPrev">
+      <action name="Execute" command="playerctl previous" />
+    </keybind>
   </keyboard>
 </labwc_config>
