@@ -1,5 +1,5 @@
 Package: karos-apps
-Version: 1.4
+Version: 1.4.1
 Section: system
 Priority: extra
 Architecture: all
@@ -8,8 +8,7 @@ Depends: swaybg,
          wireplumber,
          sound-theme-freedesktop,
          libcanberra-gtk3-module,
-         libcanberra-pulse,
-         libcanberra-utils,
+         libcanberra0,
          grim,
          slurp,
          wl-clipboard,
