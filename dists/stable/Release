@@ -1,29 +1,29 @@
-Date: Sun, 27 Dec 2026 03:06:29 +0000
+Date: Sun, 27 Dec 2026 03:23:00 +0000
 MD5Sum:
- 53964c653372d431c73e4c1ce7ff7720             1915 Packages
- f04a2d83780c16d471db6f392230138a              989 Packages.gz
- dc0ee046ebeb0d15929f7e61dcf048a0               38 Release
- 8e27b7dbfe944912604c138b063ad629             1531 dists/stable/Packages
- f4d8274f252260bb90d14b233b63c53a              804 dists/stable/Packages.gz
- 12353715f98f82d36cbb3abfa4cd7ea3             2496 dists/stable/Release
+ 0c6ff591ba7cea58813997001ef9b087             1886 Packages
+ 9020ac683a6081c30bce564a5536d0ee              979 Packages.gz
+ 4ccdac34f74c692d6593121bccdcbdc9               38 Release
+ 53964c653372d431c73e4c1ce7ff7720             1915 dists/stable/Packages
+ f04a2d83780c16d471db6f392230138a              989 dists/stable/Packages.gz
+ e2b0cc58465a07751951c6895e9274af             2496 dists/stable/Release
 SHA1:
- f25a05c1315fd21d31c4a59544f44df82c318610             1915 Packages
- 5ab722392f432704a2072c0e949b629ae3a796b9              989 Packages.gz
- 94733ecea4dd986ee800fc7b9a024c82cc7ab223               38 Release
- 6d1654c0082b43503c47fc9eb2520566afe36b1f             1531 dists/stable/Packages
- 6252916b6a00a80883c4b402676579e8b8d569bc              804 dists/stable/Packages.gz
- 0cd388eb1c68881baaaf21cd7b73cda241a7bad4             2496 dists/stable/Release
+ 6c6d79e1445eb8e1b40c1b1323d7108098535454             1886 Packages
+ ea19fac3a4c5bc1299af8411f5596a95e9accdc1              979 Packages.gz
+ 8408cf96df7e4b0404cd0bc835d28c9b304d0722               38 Release
+ f25a05c1315fd21d31c4a59544f44df82c318610             1915 dists/stable/Packages
+ 5ab722392f432704a2072c0e949b629ae3a796b9              989 dists/stable/Packages.gz
+ 2482decd1a68e6a0888724409a36e4d62beca04a             2496 dists/stable/Release
 SHA256:
- 193308769efd8e9d6cf30665105e906591ca0c0a0009f903719df91c96131990             1915 Packages
- 7eee464b211a0838f80607b5f8774db88bea5cca6306528ed00a98cb152b5320              989 Packages.gz
- a94e2e585e307a98640de5b2c4d1e6a13280e2b618fd84f144c6f474f59bdd6a               38 Release
- dc52fb3739037515c0c5460ce39a7b7146ff0973478d9315fbe7639de3b53c62             1531 dists/stable/Packages
- 9ee4a8ec1887c28ae4ca38306c24271d2f700d2b8d0dab88e0601c07c263afa4              804 dists/stable/Packages.gz
- 2517a9a48994a355ef176fd7dacf09eef01aee6952f1f1e200bafbc10c5ea5a8             2496 dists/stable/Release
+ 49ecb4dee09fd79e1bb7f0c7a5576e1f6fb3444928d7699503e9f479fce447b0             1886 Packages
+ d17b940b0f4ffc21903ed62c678dda21d730ac78b1574680e5e7261272c056ba              979 Packages.gz
+ ea9ef2d6897ea4b19f3144fb68730913b28f7e05b241f5069eb56696442bd9c3               38 Release
+ 193308769efd8e9d6cf30665105e906591ca0c0a0009f903719df91c96131990             1915 dists/stable/Packages
+ 7eee464b211a0838f80607b5f8774db88bea5cca6306528ed00a98cb152b5320              989 dists/stable/Packages.gz
+ 47820b2250377d6e9454bc01df10c1ffe0408bec9bccd6ad70dd314f8ee73a89             2496 dists/stable/Release
 SHA512:
- 7cf5f0e1d6795f603553ebd49af02b3405701abfb1245540c9249fa522dc63a16ffb452ae8d0ef859e1b334d4a543b6ff6246572b618b94152a161dab8481574             1915 Packages
- d88476e56355f8dc25b8203e9b59fe938fcabfa6df6b2f211ff80b9d909ea39eb79cdb4b0458949135f96b3d9b4c7ebac8bb4df4f6eb70d15466379c9c8487e0              989 Packages.gz
- f2cb53d71dc58ae213b2fe34558ee8031a9f5d544d42c1dfe30f37fc4870b0dbf95a027524bb5beeb166315ef9b86322a794a11297904143c7d323ecdd75b0ea               38 Release
- 5eec23c6e7780feee5014efc661ad30bbbf023e6f9dbf1da2028079c049d3f7cf12508214c73f625d12ca01099921568e84c0bbeb91c5f4deaea7ebf53ec87e3             1531 dists/stable/Packages
- 121b4037ede90a792f10f4ad09fcf6882d9441ec0b997c3053d30b8bf430cde1361b8e39b1dbdfeba075aebbf9cfe04f0577c1c7cdf00f2e4258b1882587b9ba              804 dists/stable/Packages.gz
- d02281c7cfc462476e87b7239c8604c8fdcd181d6d07f7446c37b990fc0f732b1d829f81655cd7123b0ecda87a40f872fe58b6a069748792555498efac3d3252             2496 dists/stable/Release
+ b2c56b64166ca89d0758b3e3d4c24ffc026e3a4f74ed3f7e8925cac39c6646b55051c39a7f05e7d64d3425bb161bd854932b2c5d1e294c2f44ea0def90dff8d6             1886 Packages
+ 47b7e5228b19206ebe0f139e6498ea167a80a5d3c555c0609f611a7df17aa35ec2ac15b5853ef2f62d5dfbb267bdef2e28faf1c62bee1fe420fea954bea05203              979 Packages.gz
+ e97093ad20abf30f0ff28697df44349eec00e531f7c00513f490bc689b5b841defbb862dedd2af466a43980b47583885c94d44f29b2c400ee62fc73a3e148510               38 Release
+ 7cf5f0e1d6795f603553ebd49af02b3405701abfb1245540c9249fa522dc63a16ffb452ae8d0ef859e1b334d4a543b6ff6246572b618b94152a161dab8481574             1915 dists/stable/Packages
+ d88476e56355f8dc25b8203e9b59fe938fcabfa6df6b2f211ff80b9d909ea39eb79cdb4b0458949135f96b3d9b4c7ebac8bb4df4f6eb70d15466379c9c8487e0              989 dists/stable/Packages.gz
+ 4a99f12ddd83e3f34569a8d3eb9d36b9036364ae830c17e2c146e202cfe6c9fe135ce0f75b276ed9af4628b715b98f4bba6c1646197d501a26e98dd776b0f110             2496 dists/stable/Release
