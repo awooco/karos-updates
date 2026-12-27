@@ -1,5 +1,5 @@
 Package: karos-apps
-Version: 1.4
+Version: 1.4.1
 Architecture: all
 Maintainer: karos Team <jameskuyt655@gmail.com>
 Depends: swaybg,
@@ -7,8 +7,7 @@ Depends: swaybg,
          wireplumber,
          sound-theme-freedesktop,
          libcanberra-gtk3-module,
-         libcanberra-pulse,
-         libcanberra-utils,
+         libcanberra0,
          grim,
          slurp,
          wl-clipboard,
@@ -16,24 +15,24 @@ Depends: swaybg,
          swayosd,
          labwc
 Filename: pool/main/karos-apps.deb
-Size: 87071044
-MD5sum: e521ad8bc50c4de1958bc7a3506fdf23
-SHA1: 728890ab75b484167507b7eaaf7e0a95c7cdc78f
-SHA256: 07e973a772d498677dd3902266a40a154944dc306458b98fd780354029996910
+Size: 87071036
+MD5sum: 388623f865c593c940cc3dd9ec2f11e9
+SHA1: e37ba18f62b99c8115fcf556db6f752d730d4499
+SHA256: 6d9ed1198167115d4e8a48b01beaf5bf3e0b15986768ab3c15dc687c6e6cfa64
 Section: system
 Priority: extra
 Description: karos-apps includes app updates and installs, wallpapers, sounds.
 
 Package: karos-system
-Version: 1.4
+Version: 1.4.1
 Architecture: all
 Maintainer: karos Team <jameskuyt655@gmail.com>
 Depends: grub2-common
 Filename: pool/main/karos-system.deb
-Size: 38386888
-MD5sum: 1433a1cacfc8a6c4eff9b478b6ec2cc1
-SHA1: 4b696829e6488921e758292e126f5bb007869edf
-SHA256: 00794fd7ffc54dc082e578ec96279c603c2e8b1a1c0e5e2e6dcbfb9e75af82a1
+Size: 38386892
+MD5sum: 6fe761ccf85e35b08786fdebb69c8098
+SHA1: 041f98ccaf2586dd2bb3e1522659066ca4e4eede
+SHA256: ca30295baef741c77641f854b8b2bb0bed7f3ab73dfbccbfcf1e0a4870abce37
 Section: metapackages
 Priority: optional
 Description: karos system packages
