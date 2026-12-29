@@ -1,0 +1,6 @@
+mktorrent -v \
+  -a udp://tracker.opentrackr.org:1337/announce \
+  -a udp://open.stealth.si:80/announce \
+  -w http://karos-isos.tklapp.com:8080/media/os/karos/latest.iso \
+  -o karos.torrent \
+  /media/os/karos/latest.iso
