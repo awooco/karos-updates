@@ -1,0 +1,5 @@
+{
+  "image": "https://microsoft.com",
+  "runArgs": ["--privileged"],
+  "mounts": ["source=/dev,target=/dev,type=bind"]
+}
