@@ -1,9 +1,9 @@
 Package: karos-system
-Version: 1.4.1
+Version: 1.5
 Section: metapackages
 Priority: optional
 Architecture: all
-Depends: grub2-common
+Depends: grub2-common, python3-gbinder, waydroid, lxc,
 Maintainer: karos Team <jameskuyt655@gmail.com>
 Description: karos system packages
  Metapackage for karos system components, including audio feedback,
