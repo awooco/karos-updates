@@ -1,49 +1,49 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Sun, 27 Dec 2026 03:23:00 +0000
+Date: Sat, 02 Jan 2027 01:21:56 +0000
 MD5Sum:
- 0c6ff591ba7cea58813997001ef9b087             1886 Packages
- 9020ac683a6081c30bce564a5536d0ee              979 Packages.gz
- 4ccdac34f74c692d6593121bccdcbdc9               38 Release
- 53964c653372d431c73e4c1ce7ff7720             1915 dists/stable/Packages
- f04a2d83780c16d471db6f392230138a              989 dists/stable/Packages.gz
- e2b0cc58465a07751951c6895e9274af             2496 dists/stable/Release
+ 016db2fb19f718ed6e43e072cbbfb94d             1914 Packages
+ 978f99a2c9b04b53b02f572cd69d7b6c             1006 Packages.gz
+ c3f1931e0b4daf3bc109086b27c5dde3               38 Release
+ 0c6ff591ba7cea58813997001ef9b087             1886 dists/stable/Packages
+ 9020ac683a6081c30bce564a5536d0ee              979 dists/stable/Packages.gz
+ 33befc78eb99ad827a4e8eeaabbe44d3             2496 dists/stable/Release
 SHA1:
- 6c6d79e1445eb8e1b40c1b1323d7108098535454             1886 Packages
- ea19fac3a4c5bc1299af8411f5596a95e9accdc1              979 Packages.gz
- 8408cf96df7e4b0404cd0bc835d28c9b304d0722               38 Release
- f25a05c1315fd21d31c4a59544f44df82c318610             1915 dists/stable/Packages
- 5ab722392f432704a2072c0e949b629ae3a796b9              989 dists/stable/Packages.gz
- 2482decd1a68e6a0888724409a36e4d62beca04a             2496 dists/stable/Release
+ a9f10aa5b08ccb526d341ed700cc54899bb8f32f             1914 Packages
+ bdce9d2335974a76fb3ba75c35ab490f8907685d             1006 Packages.gz
+ 64cdd051015a219d7e4acd353d37911556306b67               38 Release
+ 6c6d79e1445eb8e1b40c1b1323d7108098535454             1886 dists/stable/Packages
+ ea19fac3a4c5bc1299af8411f5596a95e9accdc1              979 dists/stable/Packages.gz
+ eb75e748f3c33e36b8a12ff52485dbb4aa8d4ff2             2496 dists/stable/Release
 SHA256:
- 49ecb4dee09fd79e1bb7f0c7a5576e1f6fb3444928d7699503e9f479fce447b0             1886 Packages
- d17b940b0f4ffc21903ed62c678dda21d730ac78b1574680e5e7261272c056ba              979 Packages.gz
- ea9ef2d6897ea4b19f3144fb68730913b28f7e05b241f5069eb56696442bd9c3               38 Release
- 193308769efd8e9d6cf30665105e906591ca0c0a0009f903719df91c96131990             1915 dists/stable/Packages
- 7eee464b211a0838f80607b5f8774db88bea5cca6306528ed00a98cb152b5320              989 dists/stable/Packages.gz
- 47820b2250377d6e9454bc01df10c1ffe0408bec9bccd6ad70dd314f8ee73a89             2496 dists/stable/Release
+ e2ad6a5eea2423b58dc0156418e5bd0e5ba45f8c4d8239e77f5e2fbedaa88b20             1914 Packages
+ a1a0c6e4e3dc90533198c9b6deaac40fa23be69dd5e79eafee120561cac538a8             1006 Packages.gz
+ d575dce7033030f770a927e2114fdcf473e97a5a3914a1dd465585eecd3270b0               38 Release
+ 49ecb4dee09fd79e1bb7f0c7a5576e1f6fb3444928d7699503e9f479fce447b0             1886 dists/stable/Packages
+ d17b940b0f4ffc21903ed62c678dda21d730ac78b1574680e5e7261272c056ba              979 dists/stable/Packages.gz
+ d3d92126ee0e0b491abffffaef8d8b043a5097925ed50459dab62d12a0db8840             2496 dists/stable/Release
 SHA512:
- b2c56b64166ca89d0758b3e3d4c24ffc026e3a4f74ed3f7e8925cac39c6646b55051c39a7f05e7d64d3425bb161bd854932b2c5d1e294c2f44ea0def90dff8d6             1886 Packages
- 47b7e5228b19206ebe0f139e6498ea167a80a5d3c555c0609f611a7df17aa35ec2ac15b5853ef2f62d5dfbb267bdef2e28faf1c62bee1fe420fea954bea05203              979 Packages.gz
- e97093ad20abf30f0ff28697df44349eec00e531f7c00513f490bc689b5b841defbb862dedd2af466a43980b47583885c94d44f29b2c400ee62fc73a3e148510               38 Release
- 7cf5f0e1d6795f603553ebd49af02b3405701abfb1245540c9249fa522dc63a16ffb452ae8d0ef859e1b334d4a543b6ff6246572b618b94152a161dab8481574             1915 dists/stable/Packages
- d88476e56355f8dc25b8203e9b59fe938fcabfa6df6b2f211ff80b9d909ea39eb79cdb4b0458949135f96b3d9b4c7ebac8bb4df4f6eb70d15466379c9c8487e0              989 dists/stable/Packages.gz
- 4a99f12ddd83e3f34569a8d3eb9d36b9036364ae830c17e2c146e202cfe6c9fe135ce0f75b276ed9af4628b715b98f4bba6c1646197d501a26e98dd776b0f110             2496 dists/stable/Release
+ 317f630ad89213dd71b89b41efee24c1ffed80f6782c6a16bcc94da3260e216b93fd94993747085e6231d83d7325db58d2c2330305428994a7777a41d3e47c31             1914 Packages
+ 225b77ec2a4fa78fdf867500b5af8f01a0c06a6e149a801e73c5525e3ee72cc386bc88c297047d6fa16b7cc415f966df533e10f131ad319c5655ea9ec3e64e6b             1006 Packages.gz
+ 752399ed9566b6fd1e82a2cd66e574ca36dfd5f907dfff1894feddc31a909df138e5cdf9a2f68949e10951f28c448382eabd97c64b6bd7b56e2ae97fe5bba5bf               38 Release
+ b2c56b64166ca89d0758b3e3d4c24ffc026e3a4f74ed3f7e8925cac39c6646b55051c39a7f05e7d64d3425bb161bd854932b2c5d1e294c2f44ea0def90dff8d6             1886 dists/stable/Packages
+ 47b7e5228b19206ebe0f139e6498ea167a80a5d3c555c0609f611a7df17aa35ec2ac15b5853ef2f62d5dfbb267bdef2e28faf1c62bee1fe420fea954bea05203              979 dists/stable/Packages.gz
+ c8cbd68bc16c9641e0d0bbbce4bdbca3e959118d3b7c1d03afd8cb65b6eeb62e4bfe04f2af4d63a342baa18c4befc20c678553a391b882a99300bc6aab9d1651             2496 dists/stable/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQJLBAEBCgA1FiEEb1PrEUNBgE/vrZE1tG5r/YD8VEIFAmswhJQXHGphbWVza3V5
-dDY1NUBnbWFpbC5jb20ACgkQtG5r/YD8VEJd6hAAjKFkPIpbrwRr17l1aoga9Y6H
-2Hgv6DYlXuOEgmpdmSlHRSDAgFcabEJsr3fyl25QrNjDS5tI57qQUZ6BoYMq6rBU
-NsreOYXBguDTA/sJrVxSF91zhROJ3a1GXIZh3H3DIRlxqfG6QLy5PQXWY2ciWhL4
-ybMYqrrcayjEXB84BodRDWmgFalpEfPcVyJaNwFyfqvSy0Xp7tBGwGxacZJPW2iH
-nHEZetqkR2iMcrdtiKFnHXXIxWLQnIzmmHeOGz4lAG+SibEveuLADKQC8wRQh3eG
-pO4lP3qCZO1H57DCPfdZbDBMK1CFRq0K0rsp5oWzemC+gGDAKcWRTiqruAiV2QRr
-2zmRnrQuQbji9VeyHQBoIEVr4Z+EFKpVQ48ylJYSfSBxOA7uLx+69FPL3k6jb5mt
-XOVQw1cFvic1AopnMWSp9hqbDIWVNHKe6nJyyZetgcd21wJjdQKsxCge0P+t9FUS
-KpULHd/vP3NvaR3fk5+NueKGczQyEbhlWkqj2vxBJtio+P5Zv3iJZn9zmPO0MQvR
-PYlnNuUn03pBLsan1ahBMQSjbuWFt/P+I8PA5y0CyDY330lZ8V4Ch4JtChGQanci
-d3Jnzbi7zaPpeyKRuSzzXkV9n5mQXspYgvSgjc0BoeAXA3SUDla0UX/4BHpDflIP
-7jhFvFI1YJUmT+qX/Jk=
-=STBn
+iQJLBAEBCgA1FiEEb1PrEUNBgE/vrZE1tG5r/YD8VEIFAms4UTUXHGphbWVza3V5
+dDY1NUBnbWFpbC5jb20ACgkQtG5r/YD8VEJpJQ//TkS5LeJNJhUIU7/oMcB79uJ9
+MucCJ0Q5mS2XC7gLRZRPAXg0K+WoWbk83LZ/ovcnR/jrBtSF9xlTmKXtcwAjh0yA
+01rVWPetNL9943PPBM1WxnL8uRVqPyJbQPBM1FboRuG+nEW/C7WDAQ8gqKaqbkgj
+Il1evXbWkzj0g18EkzK5wFKVUruFfaJzqpukG2b43JqoG9fLmxuO0YxhmLWtE+J5
+T87tFvenwItdSeA7kAosdi0mYB9TqrFD8CcxdRvJyYGdsqPWF1TGZReseBp7jOvW
+aV2uiwg8cj9+Y751vcJEdyHW8xDKeJunkaJGpbGvSempuEOdrwM++0jz43i+86iZ
+NEOzwsQVQuCuz7SD4m5R3OvTlZ5UVHg6mqehyfLb4eweQVb/GJRxvRRI2IOTiOZF
+j7fZHkAcvB1wyQNCjhH+/XIWqDdpyixIrG/j9scnvKGAWfMPhhw5SWJw3JbreGg2
+zSPz4n+SjbuSfj3bpayer/9LHvLSLQ5/HEb2TgbG+bANOs6GHKEcSoL3KLXHPlJ+
+vN5/BuXwOXBWUNYOGi0t06fGFhS6T1GWTwdU9OV5RYghlX9b27SHRE/jWQSkHghj
+O54up+eQyPUpYRbngmcktbv6xvjY8fjotPZ4MG8xvrLTYq30ThfOMEWybJgqeFmN
+byDNCRZzWh0uDmwbpr4=
+=rAYw
 -----END PGP SIGNATURE-----
