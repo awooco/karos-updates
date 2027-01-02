@@ -1,5 +1,5 @@
 Package: karos-apps
-Version: 1.4.1
+Version: 1.5
 Architecture: all
 Maintainer: karos Team <jameskuyt655@gmail.com>
 Depends: swaybg,
@@ -16,23 +16,23 @@ Depends: swaybg,
          labwc
 Filename: pool/main/karos-apps.deb
 Size: 87071036
-MD5sum: 388623f865c593c940cc3dd9ec2f11e9
-SHA1: e37ba18f62b99c8115fcf556db6f752d730d4499
-SHA256: 6d9ed1198167115d4e8a48b01beaf5bf3e0b15986768ab3c15dc687c6e6cfa64
+MD5sum: fc23c3a88657310ef90e9095212bd612
+SHA1: 3ff7b33e4ae01db1327fe612ff7f9ac317f4a475
+SHA256: 9841d2ad718001a94d2e798cfedf394a88da6b611c971593f8448142550632d9
 Section: system
 Priority: extra
 Description: karos-apps includes app updates and installs, wallpapers, sounds.
 
 Package: karos-system
-Version: 1.4.1
+Version: 1.5
 Architecture: all
 Maintainer: karos Team <jameskuyt655@gmail.com>
-Depends: grub2-common
+Depends: grub2-common, python3-gbinder, waydroid, lxc
 Filename: pool/main/karos-system.deb
-Size: 38386892
-MD5sum: 6fe761ccf85e35b08786fdebb69c8098
-SHA1: 041f98ccaf2586dd2bb3e1522659066ca4e4eede
-SHA256: ca30295baef741c77641f854b8b2bb0bed7f3ab73dfbccbfcf1e0a4870abce37
+Size: 38387264
+MD5sum: bf295c1b82e8f6f6b496b235f0594e3e
+SHA1: 09a5566bff878b95d5389d1127b241de8827cdc5
+SHA256: 32e5857fe28ef0da4eac108e521c5299f1aa637515f9c2b308a287c6cf9ce43e
 Section: metapackages
 Priority: optional
 Description: karos system packages
